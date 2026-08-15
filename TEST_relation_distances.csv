@@ -1,0 +1,1164 @@
+doc_id,relation_type,entity1_id,entity2_id,entity1_type,entity2_type,entity1_text,entity2_text,sentence_distance,same_passage,passage_idx,entity1_abs_offset,entity2_abs_offset,char_distance,novel
+15485686,Association,D001919,6331,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,bradycardia,SCN5A,0,True,0,109,8,101,Novel
+15485686,Positive_Correlation,D001919,p|SUB|V|1763|M,DiseaseOrPhenotypicFeature,SequenceVariant,bradycardia,V1763M,8,True,1,311,1566,1255,Novel
+15485686,Association,D013610,6331,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,tachycardia,SCN5A,0,True,0,97,8,89,Novel
+15485686,Positive_Correlation,D013610,p|SUB|V|1763|M,DiseaseOrPhenotypicFeature,SequenceVariant,tachycardia,V1763M,999,False,-1,97,1566,-1,Novel
+15485686,Association,6331,D001145,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Na(v)1.5,arrhythmias,0,True,1,1557,1760,203,Novel
+15485686,Negative_Correlation,D001145,D008801,DiseaseOrPhenotypicFeature,ChemicalEntity,arrhythmias,mexiletine,0,True,1,1760,1804,44,No
+15485686,Negative_Correlation,D001145,D008012,DiseaseOrPhenotypicFeature,ChemicalEntity,arrhythmias,lidocaine,0,True,1,1760,1790,30,No
+15485686,Positive_Correlation,p|SUB|V|1763|M,D001145,SequenceVariant,DiseaseOrPhenotypicFeature,V1763M,arrhythmias,0,True,1,1566,1760,194,Novel
+15485686,Positive_Correlation,p|SUB|V|1763|M,D008133,SequenceVariant,DiseaseOrPhenotypicFeature,V1763M,LQTS,0,True,1,1566,1731,165,Novel
+15485686,Association,D008133,6331,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,long QT syndrome,SCN5A,0,True,0,56,8,48,Novel
+15485686,Association,D008133,p|SUB|V||M,DiseaseOrPhenotypicFeature,SequenceVariant,LQTS,valine (GTG) to a methionine (ATG),0,True,1,685,857,172,Novel
+15485686,Association,D008133,c|SUB|G|CODON1763|A,DiseaseOrPhenotypicFeature,SequenceVariant,LQTS,G-->A substitution at codon 1763,0,True,1,685,807,122,Novel
+15485686,Negative_Correlation,D008133,D008801,DiseaseOrPhenotypicFeature,ChemicalEntity,LQTS,mexiletine,0,True,1,1731,1804,73,No
+15485686,Negative_Correlation,D008133,D008012,DiseaseOrPhenotypicFeature,ChemicalEntity,LQTS,lidocaine,0,True,1,1731,1790,59,No
+15485686,Negative_Correlation,D008801,D017180,ChemicalEntity,DiseaseOrPhenotypicFeature,mexiletine,ventricular tachycardia,0,True,1,592,630,38,No
+15485686,Negative_Correlation,D008012,D017180,ChemicalEntity,DiseaseOrPhenotypicFeature,lidocaine,ventricular tachycardia,0,True,1,555,630,75,No
+15485686,Negative_Correlation,D054537,D008801,DiseaseOrPhenotypicFeature,ChemicalEntity,atrioventricular block,mexiletine,0,True,1,482,592,110,No
+15485686,Negative_Correlation,D054537,D008012,DiseaseOrPhenotypicFeature,ChemicalEntity,atrioventricular block,lidocaine,0,True,1,482,555,73,No
+16046395,Association,4988,D010146,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,OPRM1,pain,0,True,1,165,192,27,No
+16046395,Association,4988,D019966,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,OPRM1,drug addiction,0,True,1,243,291,48,No
+16046395,Association,D019966,rs1799971,DiseaseOrPhenotypicFeature,SequenceVariant,drug addiction,A118G,0,True,1,291,356,65,Novel
+18457324,Positive_Correlation,D066126,C010013,DiseaseOrPhenotypicFeature,ChemicalEntity,cardiotoxic,doxorubicinol,0,True,1,1951,1963,12,No
+18457324,Positive_Correlation,D000438,D066126,ChemicalEntity,DiseaseOrPhenotypicFeature,anthracycline alcohol,cardiotoxic,0,True,1,2307,2295,12,No
+18457324,Association,rs1056892,D000438,SequenceVariant,ChemicalEntity,V244M,anthracycline alcohol,0,True,1,2139,2307,168,Novel
+18457324,Association,rs1056892,C010013,SequenceVariant,ChemicalEntity,M244,doxorubicinol,0,True,1,2004,1963,41,Novel
+18457324,Positive_Correlation,rs1056892,D006333,SequenceVariant,DiseaseOrPhenotypicFeature,V244M,CHF,0,True,1,1551,1574,23,Novel
+18457324,Association,rs1056892,D018943,SequenceVariant,ChemicalEntity,M244,anthracycline,0,True,1,1247,1261,14,Novel
+18457324,Association,D006333,D000438,DiseaseOrPhenotypicFeature,ChemicalEntity,CHF,anthracycline alcohol,0,True,1,2214,2307,93,Novel
+18457324,Negative_Correlation,D018943,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,anthracyclines,cancer,0,True,1,232,258,26,No
+18457324,Positive_Correlation,D018943,D066126,ChemicalEntity,DiseaseOrPhenotypicFeature,anthracycline alcohol,cardiotoxic,0,True,1,2307,2295,12,No
+18457324,Positive_Correlation,D018943,D006333,ChemicalEntity,DiseaseOrPhenotypicFeature,anthracycline,congestive heart failure,0,True,0,137,159,22,Novel
+18457324,Association,874,D066126,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CBR3,cardiotoxic,0,True,1,1904,1951,47,Novel
+18457324,Association,874,D000438,GeneOrGeneProduct,ChemicalEntity,CBR3,anthracycline alcohol,0,True,1,2134,2307,173,Novel
+18457324,Association,874,C010013,GeneOrGeneProduct,ChemicalEntity,CBR3,doxorubicinol,0,True,1,1999,1963,36,Novel
+18457324,Association,874,D006333,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CBR3,CHF,0,True,1,1546,1574,28,Novel
+18457324,Association,874,D018943,GeneOrGeneProduct,ChemicalEntity,CBR3,anthracycline,0,True,1,1242,1261,19,Novel
+1848636,Negative_Correlation,153,D008790,GeneOrGeneProduct,ChemicalEntity,beta-1 adrenoceptor,metoprolol,0,True,1,390,442,52,No
+1848636,Positive_Correlation,D013726,D007008,ChemicalEntity,DiseaseOrPhenotypicFeature,terbutaline,hypokalemia,0,True,1,617,637,20,No
+1848636,Association,D008790,D013034,ChemicalEntity,ChemicalEntity,metoprolol,sparteine,0,True,1,171,227,56,No
+1848636,Association,D008790,D003647,ChemicalEntity,ChemicalEntity,metoprolol,debrisoquine,0,True,1,171,214,43,No
+1848636,Positive_Correlation,D008790,D013726,ChemicalEntity,ChemicalEntity,metoprolol,terbutaline,0,True,1,1251,1238,13,Novel
+1848636,Negative_Correlation,D008790,D007008,ChemicalEntity,DiseaseOrPhenotypicFeature,metoprolol,hypokalemia,0,True,1,603,637,34,No
+1848636,Negative_Correlation,D008790,154,ChemicalEntity,GeneOrGeneProduct,metoprolol,beta-2 adrenoceptor,0,True,1,545,511,34,Novel
+19394258,Association,1716,C580039,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DGUOK,hepatocerebral mitochondrial DNA depletion syndrome,0,True,0,18,49,31,Novel
+19394258,Association,1716,D028361,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DGUOK,respiratory chain deficiencies,1,True,1,629,527,102,Novel
+19394258,Association,c|SUB|C|444-62|A,C580039,SequenceVariant,DiseaseOrPhenotypicFeature,c.444-62C>A,mitochondrial DNA depletion,0,True,1,420,562,142,Novel
+19394258,Association,c|SUB|C|444-62|A,D028361,SequenceVariant,DiseaseOrPhenotypicFeature,c.444-62C>A,respiratory chain deficiencies,0,True,1,420,527,107,Novel
+19565319,Positive_Correlation,rs35320474,D001321,SequenceVariant,DiseaseOrPhenotypicFeature,rs35320474,autistic symptoms,1,True,1,925,471,454,Novel
+19565319,Positive_Correlation,rs5751876,D001321,SequenceVariant,DiseaseOrPhenotypicFeature,rs5751876,autistic symptoms,1,True,1,911,471,440,Novel
+19565319,Positive_Correlation,rs3761422,D001321,SequenceVariant,DiseaseOrPhenotypicFeature,rs3761422,autistic symptoms,1,True,1,900,471,429,Novel
+19565319,Association,D000067877,rs2236624,DiseaseOrPhenotypicFeature,SequenceVariant,ASD,rs2236624,0,True,1,869,825,44,Novel
+19565319,Positive_Correlation,D001008,rs35320474,DiseaseOrPhenotypicFeature,SequenceVariant,anxiety,rs35320474,1,True,1,987,925,62,Novel
+19565319,Positive_Correlation,D001008,rs5751876,DiseaseOrPhenotypicFeature,SequenceVariant,anxiety,rs5751876,1,True,1,987,911,76,Novel
+19565319,Positive_Correlation,D001008,rs3761422,DiseaseOrPhenotypicFeature,SequenceVariant,anxiety,rs3761422,1,True,1,987,900,87,Novel
+19565319,Association,135,D016584,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ADORA2A,panic disorder,0,True,1,261,289,28,No
+19565319,Association,135,D000067877,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ADORA2A,ASD,0,True,1,1087,1132,45,Novel
+19565319,Association,135,D001008,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,adenosine A(2A) receptor,anxiety,1,True,1,230,217,13,Novel
+19565319,Association,135,D001321,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ADORA2A,autistic symptoms,0,True,0,31,62,31,Novel
+20648600,Association,p|SUB|E|164|D,p|SUB|I|195|M,SequenceVariant,SequenceVariant,E164D,I195M,0,True,1,1312,1321,9,Novel
+20648600,Association,D015658,944568,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,precore,4,True,1,254,590,336,Novel
+20648600,Association,D015658,g|SUB|G|1899|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1899A,12,True,1,254,1409,1155,Novel
+20648600,Association,D015658,g|SUB|G|1896|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1896A,12,True,1,254,1401,1147,Novel
+20648600,Association,D015658,g|SUB|G|1764|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1764A,12,True,1,254,1366,1112,Novel
+20648600,Association,D015658,g|SUB|A|1762|T,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,A1762T,12,True,1,254,1358,1104,Novel
+20648600,Association,D015658,p|SUB|I|195|M,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,I195M,11,True,1,254,1321,1067,Novel
+20648600,Association,D015658,p|SUB|E|164|D,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,E164D,11,True,1,254,1312,1058,Novel
+20648600,Association,D015658,944569,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,envelope,11,True,1,254,1296,1042,Novel
+20648600,Association,D015658,944565,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,polymerase,11,True,1,254,1204,950,Novel
+20648600,Association,D015658,p|SUB|V|173|L,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,V173L,10,True,1,254,1130,876,Novel
+20648600,Association,D015658,p|SUB|M|204|V,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,M204V,9,True,1,254,1029,775,Novel
+20648600,Association,D015658,p|SUB|L|180|M,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,L180M,9,True,1,254,1019,765,Novel
+20648600,Association,D006509,944568,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,precore,4,True,1,254,590,336,Novel
+20648600,Association,D006509,g|SUB|G|1899|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1899A,12,True,1,254,1409,1155,Novel
+20648600,Association,D006509,g|SUB|G|1896|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1896A,12,True,1,254,1401,1147,Novel
+20648600,Association,D006509,g|SUB|G|1764|A,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,G1764A,12,True,1,254,1366,1112,Novel
+20648600,Association,D006509,g|SUB|A|1762|T,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,A1762T,12,True,1,254,1358,1104,Novel
+20648600,Association,D006509,p|SUB|I|195|M,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,I195M,11,True,1,254,1321,1067,Novel
+20648600,Association,D006509,p|SUB|E|164|D,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,E164D,11,True,1,254,1312,1058,Novel
+20648600,Association,D006509,944569,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,envelope,11,True,1,254,1296,1042,Novel
+20648600,Association,D006509,944565,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,co-infected with HIV and hepatitis B virus,polymerase,11,True,1,254,1204,950,Novel
+20648600,Association,D006509,p|SUB|V|173|L,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,V173L,10,True,1,254,1130,876,Novel
+20648600,Association,D006509,p|SUB|M|204|V,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,M204V,9,True,1,254,1029,775,Novel
+20648600,Association,D006509,p|SUB|L|180|M,DiseaseOrPhenotypicFeature,SequenceVariant,co-infected with HIV and hepatitis B virus,L180M,9,True,1,254,1019,765,Novel
+20648600,Negative_Correlation,D000068698,D015658,ChemicalEntity,DiseaseOrPhenotypicFeature,TDF,co-infected with HIV and hepatitis B virus,0,True,1,205,254,49,Novel
+20648600,Negative_Correlation,D000068698,D006509,ChemicalEntity,DiseaseOrPhenotypicFeature,TDF,co-infected with HIV and hepatitis B virus,0,True,1,205,254,49,Novel
+20648600,Association,944565,944569,GeneOrGeneProduct,GeneOrGeneProduct,polymerase,envelope,0,True,1,1204,1296,92,Novel
+20648600,Association,p|SUB|V|173|L,p|SUB|I|195|M,SequenceVariant,SequenceVariant,V173L,I195M,0,True,1,1239,1321,82,Novel
+20648600,Association,p|SUB|V|173|L,p|SUB|E|164|D,SequenceVariant,SequenceVariant,V173L,E164D,0,True,1,1239,1312,73,Novel
+20648600,Association,p|SUB|V|173|L,p|SUB|M|204|V,SequenceVariant,SequenceVariant,V173L,M204V,0,True,1,1239,1259,20,Novel
+20648600,Association,p|SUB|V|173|L,p|SUB|L|180|M,SequenceVariant,SequenceVariant,V173L,L180M,0,True,1,1239,1249,10,Novel
+20648600,Association,D014766,944565,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,viremia,polymerase,2,True,1,1086,1204,118,Novel
+20648600,Association,p|SUB|M|204|V,p|SUB|I|195|M,SequenceVariant,SequenceVariant,M204V,I195M,0,True,1,1259,1321,62,Novel
+20648600,Association,p|SUB|M|204|V,p|SUB|E|164|D,SequenceVariant,SequenceVariant,M204V,E164D,0,True,1,1259,1312,53,Novel
+20648600,Association,p|SUB|M|204|V,D014766,SequenceVariant,DiseaseOrPhenotypicFeature,M204V,viremia,0,True,1,1029,1086,57,Novel
+20648600,Association,p|SUB|L|180|M,p|SUB|I|195|M,SequenceVariant,SequenceVariant,L180M,I195M,0,True,1,1249,1321,72,Novel
+20648600,Association,p|SUB|L|180|M,p|SUB|E|164|D,SequenceVariant,SequenceVariant,L180M,E164D,0,True,1,1249,1312,63,Novel
+20648600,Association,p|SUB|L|180|M,D014766,SequenceVariant,DiseaseOrPhenotypicFeature,L180M,viremia,0,True,1,1019,1086,67,Novel
+20648600,Association,p|SUB|L|180|M,p|SUB|M|204|V,SequenceVariant,SequenceVariant,L180M,M204V,0,True,1,1019,1029,10,Novel
+20648600,Negative_Correlation,D019259,D015658,ChemicalEntity,DiseaseOrPhenotypicFeature,lamivudine,co-infected with HIV and hepatitis B,0,True,0,18,72,54,Novel
+20648600,Negative_Correlation,D019259,D006509,ChemicalEntity,DiseaseOrPhenotypicFeature,lamivudine,co-infected with HIV and hepatitis B,0,True,0,18,72,54,Novel
+20648600,Comparison,D019259,D000068698,ChemicalEntity,ChemicalEntity,LAM,TDF,0,True,1,946,954,8,Novel
+20648600,Association,D019259,944565,ChemicalEntity,GeneOrGeneProduct,LAM,polymerase,2,True,1,987,1204,217,Novel
+20648600,Negative_Correlation,D019259,p|SUB|V|173|L,ChemicalEntity,SequenceVariant,LAM,V173L,1,True,1,987,1130,143,Novel
+20648600,Negative_Correlation,D019259,D014766,ChemicalEntity,DiseaseOrPhenotypicFeature,LAM,viremia,0,True,1,987,1086,99,Novel
+20648600,Negative_Correlation,D019259,p|SUB|M|204|V,ChemicalEntity,SequenceVariant,LAM,M204V,0,True,1,987,1029,42,Novel
+20648600,Negative_Correlation,D019259,p|SUB|L|180|M,ChemicalEntity,SequenceVariant,LAM,L180M,0,True,1,987,1019,32,Novel
+21976953,Association,2200,D008382,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FBN1,Marfan syndrome,0,True,1,146,177,31,Novel
+21976953,Positive_Correlation,D008382,c|SUB|T|3703|C,DiseaseOrPhenotypicFeature,SequenceVariant,MFS,c.3703T>C,3,True,1,1603,1018,585,Novel
+21976953,Positive_Correlation,D008382,p|SUB|S|1235|P,DiseaseOrPhenotypicFeature,SequenceVariant,MFS,p.S1235P,0,True,1,1603,1540,63,Novel
+2491010,Association,1756,D020388,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DMD,BMD,0,True,1,312,237,75,Novel
+25006961,Association,D002118,D008094,ChemicalEntity,ChemicalEntity,calcium,lithium,0,True,1,1413,1438,25,Novel
+25006961,Negative_Correlation,27411,D008094,GeneOrGeneProduct,ChemicalEntity,UT-A1,lithium,0,True,1,1215,1254,39,Novel
+25006961,Association,D011141,18750,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,polyuria,PKC-alpha,1,True,1,527,537,10,Novel
+25006961,Negative_Correlation,11827,18750,GeneOrGeneProduct,GeneOrGeneProduct,AQP2,PKCa,0,True,1,1314,1300,14,Novel
+25006961,Association,D008094,D011188,ChemicalEntity,ChemicalEntity,lithium,potassium,0,True,1,1438,1399,39,Novel
+25006961,Association,D008094,D012964,ChemicalEntity,ChemicalEntity,lithium,sodium,0,True,1,1438,1391,47,Novel
+25006961,Positive_Correlation,D008094,D011141,ChemicalEntity,DiseaseOrPhenotypicFeature,lithium,polyuria,0,True,1,511,527,16,No
+25006961,Negative_Correlation,D008094,11827,ChemicalEntity,GeneOrGeneProduct,lithium,AQP2,0,True,1,1254,1206,48,Novel
+25006961,Positive_Correlation,D008094,D018500,ChemicalEntity,DiseaseOrPhenotypicFeature,lithium,nephrogenic diabetes insipidus,0,True,0,32,48,16,Novel
+25006961,Negative_Correlation,18750,27411,GeneOrGeneProduct,GeneOrGeneProduct,PKCa,UT-A1,0,True,1,1521,1545,24,Novel
+25006961,Positive_Correlation,18750,D008094,GeneOrGeneProduct,ChemicalEntity,PKCa,lithium,0,True,1,1476,1464,12,Novel
+25006961,Positive_Correlation,18750,D018500,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PKC-alpha,nephrogenic diabetes insipidus,0,True,0,11,48,37,Novel
+27464336,Positive_Correlation,D000438,66853,ChemicalEntity,GeneOrGeneProduct,alcohol,ATGL,0,True,1,1762,1639,123,Novel
+27464336,Positive_Correlation,D000438,67443,ChemicalEntity,GeneOrGeneProduct,Alcohol,LC3B-I and -II,0,True,1,1434,1461,27,Novel
+27464336,Positive_Correlation,D000438,22241,ChemicalEntity,GeneOrGeneProduct,Alcohol,ULK1,0,True,1,1434,1481,47,Novel
+27464336,Positive_Correlation,D000438,67526,ChemicalEntity,GeneOrGeneProduct,Alcohol,Atg12-5,0,True,1,1434,1452,18,Novel
+27464336,Positive_Correlation,D000438,11793,ChemicalEntity,GeneOrGeneProduct,Alcohol,Atg12-5,0,True,1,1434,1452,18,Novel
+27464336,Positive_Correlation,D000438,75705,ChemicalEntity,GeneOrGeneProduct,alcohol,eIF4B,0,True,1,1286,1264,22,Novel
+27464336,Positive_Correlation,D000438,20104,ChemicalEntity,GeneOrGeneProduct,alcohol,S6,0,True,1,1286,1257,29,Novel
+27464336,Positive_Correlation,D000438,16176,ChemicalEntity,GeneOrGeneProduct,alcohol,IL-1beta,0,True,1,1780,1819,39,Novel
+27464336,Positive_Correlation,D000438,16193,ChemicalEntity,GeneOrGeneProduct,alcohol,IL-6,0,True,1,1780,1809,29,Novel
+27464336,Positive_Correlation,D000438,21926,ChemicalEntity,GeneOrGeneProduct,alcohol,TNF-alpha,0,True,1,1780,1798,18,Novel
+27464336,Negative_Correlation,D000438,12606,ChemicalEntity,GeneOrGeneProduct,alcohol,C/EBPalpha,0,True,1,1762,1724,38,Novel
+27464336,Negative_Correlation,D000438,19016,ChemicalEntity,GeneOrGeneProduct,alcohol,PPARgamma,0,True,1,1762,1710,52,Novel
+27464336,Positive_Correlation,D000438,16890,ChemicalEntity,GeneOrGeneProduct,alcohol,HSL,0,True,1,1762,1648,114,Novel
+27464336,Association,D000438,72508,ChemicalEntity,GeneOrGeneProduct,Alcohol,S6K1,0,True,0,50,103,53,Novel
+8829135,Positive_Correlation,D012601,D007859,ChemicalEntity,DiseaseOrPhenotypicFeature,scopolamine,learning and post-training consolidation deficits,0,True,1,206,226,20,No
+8829135,Bind,D013134,1813,ChemicalEntity,GeneOrGeneProduct,spiperone,D1 or D2 dopamine receptor,0,True,1,1170,1193,23,No
+8829135,Bind,D013134,1812,ChemicalEntity,GeneOrGeneProduct,spiperone,D1 or D2 dopamine receptor,0,True,1,1170,1193,23,No
+8829135,Bind,C534628,1813,ChemicalEntity,GeneOrGeneProduct,SCH 23390,D1 or D2 dopamine receptor,0,True,1,1153,1193,40,No
+8829135,Bind,C534628,1812,ChemicalEntity,GeneOrGeneProduct,SCH 23390,D1 or D2 dopamine receptor,0,True,1,1153,1193,40,No
+8829135,Positive_Correlation,D018491,D000647,ChemicalEntity,DiseaseOrPhenotypicFeature,dopaminergic agonism,amnesia,0,True,1,481,462,19,Novel
+8829135,Positive_Correlation,D000647,D001058,DiseaseOrPhenotypicFeature,ChemicalEntity,amnesia,apomorphine,0,True,1,924,943,19,No
+8829135,Negative_Correlation,C058876,D012601,ChemicalEntity,ChemicalEntity,Nefiracetam,scopolamine,0,True,1,143,206,63,Novel
+8829135,Negative_Correlation,C058876,D007859,ChemicalEntity,DiseaseOrPhenotypicFeature,Nefiracetam,learning and post-training consolidation deficits,0,True,1,143,226,83,Novel
+8829135,Negative_Correlation,C058876,D018491,ChemicalEntity,ChemicalEntity,nefiracetam,dopaminergic agonism,0,True,1,437,481,44,Novel
+8829135,Negative_Correlation,C058876,D001058,ChemicalEntity,ChemicalEntity,nefiracetam,apomorphine,0,True,1,738,754,16,Novel
+8829135,Negative_Correlation,C058876,D000647,ChemicalEntity,DiseaseOrPhenotypicFeature,nefiracetam,amnesia,0,True,1,437,462,25,Novel
+9672936,Association,D008614,D012640,ChemicalEntity,DiseaseOrPhenotypicFeature,Pethidine,seizure,0,True,0,0,21,21,Novel
+9672936,Negative_Correlation,D008614,D010149,ChemicalEntity,DiseaseOrPhenotypicFeature,pethidine,postoperative pain,0,True,0,63,77,14,No
+18503483,Negative_Correlation,D009187,D000068338,DiseaseOrPhenotypicFeature,ChemicalEntity,myelitis,everolimus,2,True,1,617,916,299,Novel
+18503483,Positive_Correlation,D009187,D016559,DiseaseOrPhenotypicFeature,ChemicalEntity,myelitis,TAC,1,True,1,617,699,82,Novel
+18503483,Negative_Correlation,D000068338,D020968,ChemicalEntity,DiseaseOrPhenotypicFeature,everolimus,brachial neuritis,0,True,0,72,34,38,Novel
+18503483,Positive_Correlation,D016559,D020258,ChemicalEntity,DiseaseOrPhenotypicFeature,TAC,Neurotoxicity,1,True,1,168,273,105,No
+18503483,Conversion,D016559,D000068338,ChemicalEntity,ChemicalEntity,tacrolimus,everolimus,0,True,0,12,72,60,No
+18503483,Positive_Correlation,D016559,D020968,ChemicalEntity,DiseaseOrPhenotypicFeature,tacrolimus,brachial neuritis,0,True,0,12,34,22,Novel
+26991973,Association,835209,C011006,GeneOrGeneProduct,ChemicalEntity,MOL1,jasmonic acid,0,True,1,1241,1306,65,Novel
+26991973,Association,835209,D005030,GeneOrGeneProduct,ChemicalEntity,MOL1,ethylene,0,True,1,1241,1293,52,Novel
+26991973,Positive_Correlation,835209,843915,GeneOrGeneProduct,GeneOrGeneProduct,MOL1,CLV1,0,True,1,1088,1123,35,Novel
+26991973,Bind,822075,836269,GeneOrGeneProduct,GeneOrGeneProduct,CLE41,PXY,0,True,1,718,724,6,No
+16112787,Positive_Correlation,D013482,C048498,ChemicalEntity,ChemicalEntity,SOD,Erdosteine,1,True,1,870,906,36,Novel
+16112787,Negative_Correlation,24248,D014640,GeneOrGeneProduct,ChemicalEntity,CAT,VCM,1,True,1,889,937,48,Novel
+16112787,Association,154968,D007674,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NAG,renal tubular injury,0,True,1,785,802,17,No
+16112787,Negative_Correlation,C048498,D007674,ChemicalEntity,DiseaseOrPhenotypicFeature,erdosteine,nephrotoxicity,0,True,0,126,96,30,Novel
+16112787,Negative_Correlation,C048498,154968,ChemicalEntity,GeneOrGeneProduct,Erdosteine,NAG,0,True,1,906,1005,99,Novel
+16112787,Negative_Correlation,C048498,D008315,ChemicalEntity,ChemicalEntity,Erdosteine,MDA,0,True,1,906,989,83,Novel
+16112787,Association,D014640,D017382,ChemicalEntity,ChemicalEntity,VCM,reactive oxygen species,0,True,1,189,247,58,No
+16112787,Positive_Correlation,D014640,D009336,ChemicalEntity,DiseaseOrPhenotypicFeature,VCM,necrosis,0,True,1,1333,1321,12,Novel
+16112787,Positive_Correlation,D014640,D012871,ChemicalEntity,DiseaseOrPhenotypicFeature,VCM,desquamation,0,True,1,1333,1303,30,Novel
+16112787,Positive_Correlation,D014640,D001284,ChemicalEntity,DiseaseOrPhenotypicFeature,VCM,atrophy,0,True,1,1333,1294,39,Novel
+16112787,Positive_Correlation,D014640,D007674,ChemicalEntity,DiseaseOrPhenotypicFeature,VCM,renal impairment,0,True,1,419,431,12,No
+16112787,Negative_Correlation,D014640,D013482,ChemicalEntity,ChemicalEntity,VCM,SOD,1,True,1,937,870,67,Novel
+16112787,Positive_Correlation,D014640,154968,ChemicalEntity,GeneOrGeneProduct,VCM,NAG,0,True,1,937,1005,68,Novel
+16112787,Positive_Correlation,D014640,D008315,ChemicalEntity,ChemicalEntity,VCM,MDA,0,True,1,937,989,52,Novel
+16112787,Negative_Correlation,D014640,C048498,ChemicalEntity,ChemicalEntity,VCM,erdosteine,0,True,1,508,517,9,Novel
+21405999,Association,D008268,2978,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,macular dystrophy,GUCA1A,0,True,1,263,141,122,No
+21405999,Bind,D002118,2979,ChemicalEntity,GeneOrGeneProduct,calcium,GCAP2,0,True,1,1240,1264,24,No
+21405999,Association,rs139923590,D002118,SequenceVariant,ChemicalEntity,p.Glu155Asp,calcium,0,True,1,1201,1240,39,Novel
+21405999,Association,D000077765,2978,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cone dystrophy,GUCA1A,0,True,1,224,141,83,No
+21405999,Positive_Correlation,D000077765,rs139923590,DiseaseOrPhenotypicFeature,SequenceVariant,cone dystrophy,c.465G>T,2,True,1,687,1097,410,Novel
+21405999,Positive_Correlation,D000077765,rs3749921,DiseaseOrPhenotypicFeature,SequenceVariant,cone dystrophy,c.171T>C,2,True,1,687,1087,400,Novel
+21405999,Positive_Correlation,D000077765,rs1474867,DiseaseOrPhenotypicFeature,SequenceVariant,cone dystrophy,c.-17T>C,2,True,1,687,1077,390,Novel
+21405999,Association,D000071700,2978,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cone rod dystrophy,GUCA1A,0,True,1,240,141,99,No
+21405999,Positive_Correlation,D000071700,rs139923590,DiseaseOrPhenotypicFeature,SequenceVariant,cone rod dystrophy,c.465G>T,2,True,1,705,1097,392,Novel
+21405999,Positive_Correlation,D000071700,rs3749921,DiseaseOrPhenotypicFeature,SequenceVariant,cone rod dystrophy,c.171T>C,2,True,1,705,1087,382,Novel
+21405999,Positive_Correlation,D000071700,rs1474867,DiseaseOrPhenotypicFeature,SequenceVariant,cone rod dystrophy,c.-17T>C,2,True,1,705,1077,372,Novel
+21405999,Association,2979,D012164,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GUCA1B,retinal disease,0,True,1,303,338,35,No
+21405999,Association,2979,D012162,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GUCA1B,retinal degenerations,0,True,1,1451,1484,33,Novel
+21405999,Association,2979,D000077765,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GUCA1B,cone and cone rod dystrophy,0,True,0,26,74,48,Novel
+21405999,Association,2979,D000071700,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GUCA1B,cone and cone rod dystrophy,0,True,0,26,74,48,Novel
+15233872,Positive_Correlation,D000244,D010100,ChemicalEntity,ChemicalEntity,ADP,oxygen,0,True,1,746,761,15,No
+15233872,Positive_Correlation,D007545,D009203,ChemicalEntity,DiseaseOrPhenotypicFeature,isoproterenol,myocardial infarction,0,True,0,52,74,22,No
+15233872,Positive_Correlation,C007145,D010100,ChemicalEntity,ChemicalEntity,TCR,oxygen,1,True,1,807,761,46,Novel
+15233872,Positive_Correlation,C007145,D000244,ChemicalEntity,ChemicalEntity,TCR,ADP,1,True,1,807,746,61,Novel
+15233872,Association,C007145,D008055,ChemicalEntity,ChemicalEntity,TCR,lipid,0,True,1,393,490,97,Novel
+15233872,Negative_Correlation,C007145,D007545,ChemicalEntity,ChemicalEntity,TCR,isoproterenol,0,True,1,635,653,18,Novel
+15233872,Negative_Correlation,C007145,D009203,ChemicalEntity,DiseaseOrPhenotypicFeature,TCR,myocardial infarction,0,True,1,316,346,30,Novel
+17059986,Cotreatment,D011188,D008274,ChemicalEntity,ChemicalEntity,potassium,magnesium,0,True,1,1221,1235,14,No
+17059986,Association,c|SUB|G|2633+1|C,D011559,SequenceVariant,DiseaseOrPhenotypicFeature,c.2633+1G>C,pseudotumor cerebri,2,True,1,1074,1390,316,Novel
+17059986,Association,c|SUB|G|2633+1|C,D053579,SequenceVariant,DiseaseOrPhenotypicFeature,c.2633+1G>C,GS,0,True,1,846,897,51,Novel
+17059986,Association,c|SUB|G||C,D011559,SequenceVariant,DiseaseOrPhenotypicFeature,guanine to cytosine,pseudotumor cerebri,3,True,1,779,380,399,Novel
+17059986,Association,c|SUB|G||C,D053579,SequenceVariant,DiseaseOrPhenotypicFeature,guanine to cytosine,GS,0,True,1,779,897,118,Novel
+17059986,Association,rs148038173,D053579,SequenceVariant,DiseaseOrPhenotypicFeature,p.Ser555Leu,GS,0,True,1,754,897,143,Novel
+17059986,Association,D011559,rs148038173,DiseaseOrPhenotypicFeature,SequenceVariant,pseudotumor cerebri,serine by leucine at amino acid position 555,3,True,1,380,708,328,Novel
+17059986,Negative_Correlation,D053579,D008274,DiseaseOrPhenotypicFeature,ChemicalEntity,GS,magnesium,1,True,1,1382,1235,147,Novel
+17059986,Negative_Correlation,D053579,D011188,DiseaseOrPhenotypicFeature,ChemicalEntity,GS,potassium,1,True,1,1382,1221,161,Novel
+17059986,Association,6559,D011559,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SLC12A3,idiopathic intracranial hypertension,0,True,0,29,75,46,Novel
+17059986,Association,6559,D053579,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SLC12A3,Gitelman syndrome,0,True,0,29,53,24,Novel
+18991055,Positive_Correlation,rs13266634,D003924,SequenceVariant,DiseaseOrPhenotypicFeature,Rs13266634,T2DM,1,True,1,1279,1273,6,Novel
+18991055,Positive_Correlation,rs2237892,D003924,SequenceVariant,DiseaseOrPhenotypicFeature,rs2237892,T2DM,0,True,1,1174,1273,99,Novel
+18991055,Positive_Correlation,rs10811661,D003924,SequenceVariant,DiseaseOrPhenotypicFeature,rs10811661,T2DM,1,True,1,672,600,72,Novel
+18991055,Positive_Correlation,rs1111875,D003924,SequenceVariant,DiseaseOrPhenotypicFeature,rs1111875,T2DM,1,True,1,661,600,61,Novel
+18991055,Association,D003924,169026,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,T2DM,SLC30A8,0,True,1,1556,1531,25,Novel
+18991055,Association,D003924,3784,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,KCNQ1,0,True,0,100,90,10,Novel
+18991055,Association,D003924,54901,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,CDKAL1,0,True,0,100,82,18,Novel
+18991055,Association,D003924,1030,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,CDKN2A/B,0,True,0,100,52,48,Novel
+18991055,Association,D003924,1029,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,CDKN2A/B,0,True,0,100,52,48,Novel
+18991055,Association,D003924,3087,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,HHEX,0,True,0,100,46,54,Novel
+18991055,Positive_Correlation,rs7754840,D003924,SequenceVariant,DiseaseOrPhenotypicFeature,rs7754840,T2DM,1,True,1,716,600,116,Novel
+20705401,Association,rs4912138,D011605,SequenceVariant,DiseaseOrPhenotypicFeature,rs4912138,psychosis,0,True,1,1784,1820,36,Novel
+20705401,Association,rs4912138,D008694,SequenceVariant,ChemicalEntity,rs4912138,METH,0,True,1,1784,1807,23,Novel
+20705401,Association,rs1805054,D011605,SequenceVariant,DiseaseOrPhenotypicFeature,rs1805054,psychosis,0,True,1,1770,1820,50,Novel
+20705401,Association,rs1805054,D008694,SequenceVariant,ChemicalEntity,rs1805054,METH,0,True,1,1770,1807,37,Novel
+20705401,Association,rs6693503,D011605,SequenceVariant,DiseaseOrPhenotypicFeature,rs6693503,psychosis,0,True,1,1458,1501,43,Novel
+20705401,Association,rs6693503,D008694,SequenceVariant,ChemicalEntity,rs6693503,METH,0,True,1,1458,1488,30,Novel
+20705401,Association,D010622,D012702,ChemicalEntity,ChemicalEntity,phencyclidine,5-HT6 receptor antagonist,0,True,1,582,612,30,No
+20705401,Association,D012702,D012559,ChemicalEntity,DiseaseOrPhenotypicFeature,5-HT6 receptor antagonist,schizophrenia,1,True,1,612,741,129,No
+20705401,Association,D003913,D012702,ChemicalEntity,ChemicalEntity,d-amphetamine,5-HT6 receptor antagonist,0,True,1,565,612,47,No
+20705401,Positive_Correlation,D003913,D006948,ChemicalEntity,DiseaseOrPhenotypicFeature,d-amphetamine,hyperactivity,0,True,1,395,417,22,No
+20705401,Association,3362,D000077152,GeneOrGeneProduct,ChemicalEntity,serotonin 6 (5-HT6) receptor,olanzapine,0,True,1,255,379,124,No
+20705401,Association,3362,D003024,GeneOrGeneProduct,ChemicalEntity,serotonin 6 (5-HT6) receptor,clozapine,0,True,1,255,365,110,No
+20705401,Association,3362,D014150,GeneOrGeneProduct,ChemicalEntity,serotonin 6 (5-HT6) receptor,antipsychotics,0,True,1,255,341,86,No
+20705401,Association,3362,D006948,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,serotonin 6 (5-HT6) receptor,hyperactivity,0,True,1,255,417,162,No
+20705401,Association,3362,D011605,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,HTR6,psychosis,0,True,1,1798,1820,22,Novel
+20705401,Association,3362,D008694,GeneOrGeneProduct,ChemicalEntity,HTR6,METH,0,True,1,1798,1807,9,Novel
+20705401,Negative_Correlation,D011605,D000077152,DiseaseOrPhenotypicFeature,ChemicalEntity,psychotic disorders,olanzapine,1,True,1,208,379,171,No
+20705401,Negative_Correlation,D011605,D003024,DiseaseOrPhenotypicFeature,ChemicalEntity,psychotic disorders,clozapine,1,True,1,208,365,157,No
+20705401,Positive_Correlation,D008694,D011605,ChemicalEntity,DiseaseOrPhenotypicFeature,METH,psychosis,0,True,1,1072,1085,13,No
+22369755,Association,5268,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SERPINB5,tumor,0,True,1,1500,1447,53,Novel
+22369755,Association,27022,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FOXD3,tumor,0,True,1,1475,1447,28,Novel
+22369755,Association,1033,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CDKN3,tumor,0,True,1,1465,1447,18,Novel
+22369755,Association,D009369,6774,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cancer,STAT3,0,True,1,938,1122,184,Novel
+22369755,Association,D009369,1029,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cancer,CDKN2A,0,True,1,938,1111,173,Novel
+22369755,Association,D009369,3082,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cancer,HGF,0,True,1,938,1060,122,Novel
+22369755,Association,D009369,1950,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cancer,EGF,0,True,1,938,1037,99,Novel
+22369755,Positive_Correlation,5925,C016583,GeneOrGeneProduct,ChemicalEntity,RB1,NNK,1,True,1,854,981,127,Novel
+22369755,Positive_Correlation,3815,C016583,GeneOrGeneProduct,ChemicalEntity,KIT,NNK,0,True,1,846,725,121,Novel
+22369755,Positive_Correlation,207,C016583,GeneOrGeneProduct,ChemicalEntity,AKT1,NNK,0,True,1,840,725,115,Novel
+22369755,Positive_Correlation,6714,C016583,GeneOrGeneProduct,ChemicalEntity,SRC,NNK,0,True,1,821,725,96,Novel
+22369755,Positive_Correlation,4893,C016583,GeneOrGeneProduct,ChemicalEntity,NRAS,NNK,0,True,1,812,725,87,Novel
+22369755,Positive_Correlation,2113,C016583,GeneOrGeneProduct,ChemicalEntity,ETS1,NNK,0,True,1,806,725,81,Novel
+22369755,Positive_Correlation,57152,864,GeneOrGeneProduct,GeneOrGeneProduct,rSLURP-1,RUNX3,0,True,1,1579,1610,31,Novel
+22369755,Association,57152,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,rSLURP-1,cancer,1,True,1,922,938,16,Novel
+22369755,Positive_Correlation,C016583,864,ChemicalEntity,GeneOrGeneProduct,NNK,RUNX3,0,True,1,1557,1610,53,Novel
+22369755,Negative_Correlation,C016583,5268,ChemicalEntity,GeneOrGeneProduct,NNK,SERPINB5,1,True,1,1557,1500,57,Novel
+22369755,Negative_Correlation,C016583,27022,ChemicalEntity,GeneOrGeneProduct,NNK,FOXD3,1,True,1,1557,1475,82,Novel
+22369755,Negative_Correlation,C016583,1033,ChemicalEntity,GeneOrGeneProduct,NNK,CDKN3,1,True,1,1557,1465,92,Novel
+22369755,Negative_Correlation,C016583,1499,ChemicalEntity,GeneOrGeneProduct,NNK,CTNNB1,0,True,1,1325,1357,32,Novel
+22369755,Negative_Correlation,C016583,841,ChemicalEntity,GeneOrGeneProduct,NNK,CASP8,1,True,1,1325,1255,70,Novel
+22369755,Negative_Correlation,C016583,581,ChemicalEntity,GeneOrGeneProduct,NNK,BAX,1,True,1,1325,1247,78,Novel
+22369755,Negative_Correlation,C016583,7124,ChemicalEntity,GeneOrGeneProduct,NNK,TNF,0,True,1,1143,1233,90,Novel
+22369755,Positive_Correlation,C016583,596,ChemicalEntity,GeneOrGeneProduct,NNK,BCL2,0,True,1,1143,1183,40,Novel
+22369755,Positive_Correlation,C016583,6774,ChemicalEntity,GeneOrGeneProduct,NNK,STAT3,1,True,1,1143,1122,21,Novel
+22369755,Positive_Correlation,C016583,1029,ChemicalEntity,GeneOrGeneProduct,NNK,CDKN2A,1,True,1,1143,1111,32,Novel
+22369755,Positive_Correlation,C016583,3082,ChemicalEntity,GeneOrGeneProduct,NNK,HGF,0,True,1,981,1060,79,Novel
+22369755,Positive_Correlation,C016583,1950,ChemicalEntity,GeneOrGeneProduct,NNK,EGF,0,True,1,981,1037,56,Novel
+22369755,Association,C016583,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,NNK,carcinogenic,0,True,1,285,301,16,Novel
+22369755,Positive_Correlation,C016583,5290,ChemicalEntity,GeneOrGeneProduct,NNK,PIK3CA,0,True,1,725,789,64,Novel
+22369755,Positive_Correlation,C016583,4602,ChemicalEntity,GeneOrGeneProduct,NNK,MYB,0,True,1,725,781,56,Novel
+22369755,Negative_Correlation,C016583,57152,ChemicalEntity,GeneOrGeneProduct,NNK,SLURP-1,0,True,0,22,30,8,Novel
+27959387,Association,3123,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,HLA,malignancy,0,True,1,1383,1249,134,No
+27959387,Positive_Correlation,3123,D000431,GeneOrGeneProduct,ChemicalEntity,HLA,ethanol,3,True,1,1383,1659,276,Novel
+27959387,Association,282617,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,interferon,malignancy,0,True,1,1359,1249,110,No
+27959387,Positive_Correlation,282617,D000431,GeneOrGeneProduct,ChemicalEntity,interferon,ethanol,3,True,1,1359,1659,300,Novel
+27959387,Association,5241,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PGR,malignancy,0,True,1,1331,1249,82,No
+27959387,Positive_Correlation,5241,D000431,GeneOrGeneProduct,ChemicalEntity,PGR,ethanol,3,True,1,1331,1659,328,Novel
+27959387,Association,8626,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,TP63,malignancy,0,True,1,1321,1249,72,No
+27959387,Positive_Correlation,8626,D000431,GeneOrGeneProduct,ChemicalEntity,TP63,ethanol,3,True,1,1321,1659,338,Novel
+27959387,Association,3694,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ITGB6,malignancy,0,True,1,1314,1249,65,No
+27959387,Positive_Correlation,3694,D000431,GeneOrGeneProduct,ChemicalEntity,ITGB6,ethanol,2,True,1,1314,981,333,Novel
+27959387,Association,3866,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,KRT15,malignancy,0,True,1,1307,1249,58,No
+27959387,Positive_Correlation,3866,D000431,GeneOrGeneProduct,ChemicalEntity,KRT15,ethanol,2,True,1,1307,981,326,Novel
+27959387,Association,9518,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GDF15,malignancy,0,True,1,1300,1249,51,No
+27959387,Positive_Correlation,9518,D000431,GeneOrGeneProduct,ChemicalEntity,GDF15,ethanol,2,True,1,1300,981,319,Novel
+27959387,Association,54809,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SAMD9,malignancy,0,True,1,1293,1249,44,No
+27959387,Positive_Correlation,54809,D000431,GeneOrGeneProduct,ChemicalEntity,SAMD9,ethanol,2,True,1,1293,981,312,Novel
+27959387,Association,12,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SERPINA3,malignancy,0,True,1,1283,1249,34,No
+27959387,Positive_Correlation,12,D000431,GeneOrGeneProduct,ChemicalEntity,SERPINA3,ethanol,2,True,1,1283,981,302,Novel
+27959387,Association,79689,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,STEAP4,malignancy,0,True,1,1275,1249,26,No
+27959387,Positive_Correlation,79689,D000431,GeneOrGeneProduct,ChemicalEntity,STEAP4,ethanol,2,True,1,1275,981,294,Novel
+27959387,Association,D009369,4680,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,malignancy,Ceacam6,0,True,1,1045,1063,18,No
+27959387,Positive_Correlation,79923,D000438,GeneOrGeneProduct,ChemicalEntity,Nanog,alcohol,0,True,1,890,797,93,Novel
+27959387,Positive_Correlation,5460,D000438,GeneOrGeneProduct,ChemicalEntity,Oct4,alcohol,0,True,1,881,797,84,Novel
+27959387,Positive_Correlation,D000438,D001943,ChemicalEntity,DiseaseOrPhenotypicFeature,Alcohol,breast cancer,0,True,1,90,131,41,No
+27959387,Positive_Correlation,D000438,D000431,ChemicalEntity,ChemicalEntity,alcohol,ethanol,0,True,1,341,326,15,No
+27959387,Association,D000431,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,ethanol,malignancy,0,True,1,981,1045,64,Novel
+27959387,Positive_Correlation,D000431,4501,ChemicalEntity,GeneOrGeneProduct,ethanol,metallothionein,1,True,1,981,1157,176,Novel
+27959387,Positive_Correlation,D000431,4680,ChemicalEntity,GeneOrGeneProduct,ethanol,Ceacam6,0,True,1,981,1063,82,Novel
+27959387,Positive_Correlation,D000431,79923,ChemicalEntity,GeneOrGeneProduct,ethanol,Nanog,0,True,1,981,1014,33,Novel
+27959387,Positive_Correlation,D000431,5460,ChemicalEntity,GeneOrGeneProduct,ethanol,Oct4,0,True,1,981,1005,24,Novel
+27959387,Positive_Correlation,D000431,D001943,ChemicalEntity,DiseaseOrPhenotypicFeature,ethanol,breast cancer,0,True,0,51,28,23,Novel
+21684788,Positive_Correlation,c|DEL||1.44M,D016111,SequenceVariant,DiseaseOrPhenotypicFeature,1.44-Mb contiguous gene deletion,SLS,1,True,1,1126,975,151,Novel
+21684788,Association,p|SUB|P|136|L,D016111,SequenceVariant,DiseaseOrPhenotypicFeature,P136L,SLS,1,True,1,1194,1311,117,Novel
+21684788,Association,c|SUB|C|407|T,D016111,SequenceVariant,DiseaseOrPhenotypicFeature,c.407C>T,SLS,1,True,1,1184,1311,127,Novel
+21684788,Association,218,D016111,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ALDH3A1,SLS,0,True,1,849,750,99,Novel
+21684788,Association,c|DEL||352K,D016111,SequenceVariant,DiseaseOrPhenotypicFeature,352-kb deletion,SLS,0,True,1,782,750,32,Novel
+21684788,Association,D016111,224,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,SLS,ALDH3A2 and 4,0,True,1,750,808,58,Novel
+21684788,Association,224,C001634,GeneOrGeneProduct,ChemicalEntity,fatty aldehyde dehydrogenase,fatty aldehyde,0,True,1,225,297,72,No
+21684788,Association,224,D005227,GeneOrGeneProduct,ChemicalEntity,fatty aldehyde dehydrogenase,fatty acid,0,True,1,225,315,90,No
+26937641,Association,6351,D008107,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CCl4,hepatic fibrogenesis,0,True,1,1133,1111,22,Novel
+26937641,Positive_Correlation,6351,20210,GeneOrGeneProduct,GeneOrGeneProduct,CCl4,SAA3,0,True,1,1133,1204,71,Novel
+26937641,Positive_Correlation,6351,20208,GeneOrGeneProduct,GeneOrGeneProduct,CCl4,SAA1,0,True,1,1133,1195,62,Novel
+26937641,Association,D008107,20210,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,hepatic fibrogenesis,SAA3,0,True,1,1111,1204,93,Novel
+26937641,Association,D008107,20208,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,hepatic fibrogenesis,SAA1,0,True,1,1111,1195,84,Novel
+26937641,Association,81687,5599,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,JNK,0,True,1,679,705,26,Novel
+26937641,Association,81687,116554,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,JNK,0,True,1,679,705,26,Novel
+26937641,Association,81687,81736,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,NF-kappaB,0,True,1,679,690,11,Novel
+26937641,Association,81687,4790,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,NF-kappaB,0,True,1,679,690,11,Novel
+26937641,Association,4318,5599,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,JNK,0,True,1,679,705,26,Novel
+26937641,Association,4318,116554,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,JNK,0,True,1,679,705,26,Novel
+26937641,Association,4318,81736,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,NF-kappaB,0,True,1,679,690,11,Novel
+26937641,Association,4318,4790,GeneOrGeneProduct,GeneOrGeneProduct,MMP9,NF-kappaB,0,True,1,679,690,11,Novel
+26937641,Association,81780,5599,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,JNK,0,True,1,668,705,37,Novel
+26937641,Association,81780,116554,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,JNK,0,True,1,668,705,37,Novel
+26937641,Association,81780,81736,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,NF-kappaB,0,True,1,668,690,22,Novel
+26937641,Association,81780,4790,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,NF-kappaB,0,True,1,668,690,22,Novel
+26937641,Association,6352,5599,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,JNK,0,True,1,668,705,37,Novel
+26937641,Association,6352,116554,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,JNK,0,True,1,668,705,37,Novel
+26937641,Association,6352,81736,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,NF-kappaB,0,True,1,668,690,22,Novel
+26937641,Association,6352,4790,GeneOrGeneProduct,GeneOrGeneProduct,RANTES,NF-kappaB,0,True,1,668,690,22,Novel
+26937641,Association,6347,5599,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,JNK,0,True,1,661,705,44,Novel
+26937641,Association,6347,116554,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,JNK,0,True,1,661,705,44,Novel
+26937641,Association,6347,81736,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,NF-kappaB,0,True,1,661,690,29,Novel
+26937641,Association,6347,4790,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,NF-kappaB,0,True,1,661,690,29,Novel
+26937641,Association,24770,5599,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,JNK,0,True,1,661,705,44,Novel
+26937641,Association,24770,116554,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,JNK,0,True,1,661,705,44,Novel
+26937641,Association,24770,81736,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,NF-kappaB,0,True,1,661,690,29,Novel
+26937641,Association,24770,4790,GeneOrGeneProduct,GeneOrGeneProduct,MCP-1,NF-kappaB,0,True,1,661,690,29,Novel
+26937641,Association,81736,308,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,Annexin V,0,True,1,739,863,124,Novel
+26937641,Association,81736,25673,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,Annexin V,0,True,1,739,863,124,Novel
+26937641,Association,81736,25591,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,PARP,0,True,1,739,845,106,Novel
+26937641,Association,81736,142,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,PARP,0,True,1,739,845,106,Novel
+26937641,Association,81736,836,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,caspase 3,0,True,1,739,831,92,Novel
+26937641,Association,81736,25402,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,caspase 3,0,True,1,739,831,92,Novel
+26937641,Association,81736,6288,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Association,81736,20210,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Association,81736,20208,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Association,4790,308,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,Annexin V,0,True,1,739,863,124,Novel
+26937641,Association,4790,25673,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,Annexin V,0,True,1,739,863,124,Novel
+26937641,Association,4790,25591,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,PARP,0,True,1,739,845,106,Novel
+26937641,Association,4790,142,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,PARP,0,True,1,739,845,106,Novel
+26937641,Association,4790,836,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,caspase 3,0,True,1,739,831,92,Novel
+26937641,Association,4790,25402,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,caspase 3,0,True,1,739,831,92,Novel
+26937641,Association,4790,6288,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Association,4790,20210,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Association,4790,20208,GeneOrGeneProduct,GeneOrGeneProduct,NF-kappaB,SAA,0,True,1,739,779,40,Novel
+26937641,Positive_Correlation,6288,9641,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,6288,84351,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,6288,5594,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,6288,116590,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Association,6288,308,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,6288,25673,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,6288,25591,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,6288,142,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,6288,836,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Association,6288,25402,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Positive_Correlation,6288,5599,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,6288,116554,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,6288,81687,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,6288,4318,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,6288,81780,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,6288,6352,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,6288,6347,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,6288,24770,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,6288,24185,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,6288,207,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20210,9641,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,20210,84351,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,20210,5594,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20210,116590,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Association,20210,308,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,20210,25673,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,20210,25591,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,20210,142,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,20210,836,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Association,20210,25402,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Positive_Correlation,20210,5599,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20210,116554,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20210,81687,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,20210,4318,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,20210,81780,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,20210,6352,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,20210,6347,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,20210,24770,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,20210,24185,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20210,207,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20208,9641,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,20208,84351,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,IkappaB kinase,0,True,1,438,473,35,Novel
+26937641,Positive_Correlation,20208,5594,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20208,116590,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Association,20208,308,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,20208,25673,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,Annexin V,1,True,1,883,863,20,Novel
+26937641,Association,20208,25591,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,20208,142,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,PARP,1,True,1,883,845,38,Novel
+26937641,Association,20208,836,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Association,20208,25402,GeneOrGeneProduct,GeneOrGeneProduct,SAA,caspase 3,0,True,1,779,831,52,Novel
+26937641,Positive_Correlation,20208,5599,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20208,116554,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20208,81687,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,20208,4318,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MMP9,0,True,1,616,679,63,Novel
+26937641,Positive_Correlation,20208,81780,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,20208,6352,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,RANTES,0,True,1,616,668,52,Novel
+26937641,Positive_Correlation,20208,6347,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,20208,24770,GeneOrGeneProduct,GeneOrGeneProduct,Serum amyloid A,MCP-1,0,True,1,616,661,45,Novel
+26937641,Positive_Correlation,20208,24185,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+26937641,Positive_Correlation,20208,207,GeneOrGeneProduct,GeneOrGeneProduct,SAA,MAP kinases,0,True,1,995,1014,19,Novel
+15464247,Association,D014766,c|Allele|C|1188,DiseaseOrPhenotypicFeature,SequenceVariant,viremia,1188-C,0,True,1,1018,1052,34,Novel
+15464247,Association,D014766,3593,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,viremia,IL12B,0,True,1,1018,1039,21,Novel
+15824163,Association,D008545,673,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,melanoma,BRAF,0,True,0,26,16,10,No
+26900322,Association,rs7356506,D002386,SequenceVariant,DiseaseOrPhenotypicFeature,rs7356506,cataract,0,True,1,1348,1405,57,Novel
+26900322,Association,rs7356506,D014607,SequenceVariant,DiseaseOrPhenotypicFeature,7356506,VKH syndrome,0,True,1,1854,1867,13,Novel
+26900322,Association,3426,D014605,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CFI,uveitis,1,True,1,306,210,96,No
+26900322,Association,3426,D002386,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CFI,cataract,0,True,1,1344,1405,61,Novel
+26900322,Association,3426,D014607,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CFI,VKH syndrome,0,True,1,1850,1867,17,Novel
+16840830,Association,D018761,p|SUB|D||Y,DiseaseOrPhenotypicFeature,SequenceVariant,MEN1,aspartic acid by tyrosine,8,True,1,123,1270,1147,Novel
+16840830,Association,D018761,p|SUB|D|418|Y,DiseaseOrPhenotypicFeature,SequenceVariant,MEN1,mutation at codon 418 of exon 9 (GAC-->TAT),8,True,1,123,1192,1069,Novel
+16840830,Association,D018761,p|SUB|K||E,DiseaseOrPhenotypicFeature,SequenceVariant,MEN1,lysine by glutamic acid,7,True,1,123,1098,975,Novel
+16840830,Association,D018761,p|SUB|K|557|E,DiseaseOrPhenotypicFeature,SequenceVariant,MEN1,A to G transition at codon 557 (AAG-->GAG),7,True,1,123,1003,880,Novel
+16840830,Association,4221,D018761,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MEN1,multiple endocrine neoplasia-1,0,True,0,27,54,27,Novel
+15668505,Positive_Correlation,rs144848,D010051,SequenceVariant,DiseaseOrPhenotypicFeature,N372H,ovarian cancer,0,True,1,1017,965,52,No
+15668505,Positive_Correlation,rs144848,D001943,SequenceVariant,DiseaseOrPhenotypicFeature,N372H,breast and ovarian cancer,1,True,1,381,280,101,No
+15668505,Association,672,D010051,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BRCA1,breast or ovarian cancer,0,True,1,521,488,33,No
+15668505,Association,672,D001943,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BRCA1,breast cancer,0,True,1,903,875,28,No
+15668505,Association,D010051,g|Allele|A|203,DiseaseOrPhenotypicFeature,SequenceVariant,ovarian cancer,203A,0,True,1,965,1107,142,Novel
+15668505,Association,675,D010051,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BRCA2,breast or ovarian cancer,0,True,1,470,488,18,No
+15668505,Association,675,D001943,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BRCA2,breast or ovarian cancer,0,True,1,470,488,18,No
+26847345,Association,6876,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,transgelin,cancer,0,True,1,247,261,14,Novel
+26847345,Negative_Correlation,6876,5789,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,PTPRD,1,True,1,1757,1711,46,Novel
+26847345,Negative_Correlation,6876,64919,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,BCL11B,1,True,1,1757,1699,58,Novel
+26847345,Negative_Correlation,6876,133418,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,EMB,1,True,1,1757,1694,63,Novel
+26847345,Positive_Correlation,6876,10806,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,SDCCAG8,1,True,1,1757,1648,109,Novel
+26847345,Positive_Correlation,6876,7145,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,TNS1,1,True,1,1757,1672,85,Novel
+26847345,Positive_Correlation,6876,55740,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,Mena,1,True,1,1757,1662,95,Novel
+26847345,Positive_Correlation,6876,51361,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,HOOK1,1,True,1,1757,1641,116,Novel
+26847345,Association,6876,60,GeneOrGeneProduct,GeneOrGeneProduct,transgelin,actin,0,True,1,1430,1573,143,Novel
+26847345,Association,6876,D008175,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,transgelin,lung metastases,1,True,1,1262,1180,82,Novel
+26847345,Association,6876,D015179,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,transgelin,colorectal cancer,0,True,1,533,554,21,Novel
+15818664,Association,c|SUB|G|-4|A,D006984,SequenceVariant,DiseaseOrPhenotypicFeature,-4-bp G-to-A,hypertrophy,1,True,1,1962,1844,118,Novel
+15818664,Positive_Correlation,c|SUB|G|-4|A,D043564,SequenceVariant,ChemicalEntity,-4-bp G-to-A,PPi,0,True,1,1962,2053,91,Novel
+15818664,Positive_Correlation,D002805,c|SUB|G|-4|A,DiseaseOrPhenotypicFeature,SequenceVariant,sporadic chondrocalcinosis,-4-basepair G-to-A,0,True,0,15,49,34,Novel
+15818664,Association,D002805,D043564,DiseaseOrPhenotypicFeature,ChemicalEntity,autosomal-dominant familial chondrocalcinosis,PPi,0,True,1,391,361,30,No
+15818664,Association,D002805,c|DEL||GAG,DiseaseOrPhenotypicFeature,SequenceVariant,familial chondrocalcinosis,GAG deletion,0,True,1,1449,1401,48,Novel
+15818664,Association,D002805,c|SUB|C|14|T,DiseaseOrPhenotypicFeature,SequenceVariant,familial and sporadic chondrocalcinosis,+14 bp C-to-T,0,True,1,1331,1372,41,Novel
+15818664,Association,D002805,c|SUB|G||A,DiseaseOrPhenotypicFeature,SequenceVariant,Sporadic chondrocalcinosis,G-to-A,0,True,1,998,1047,49,Novel
+15818664,Association,56172,D006984,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ANKH,hypertrophy,0,True,1,1750,1844,94,Novel
+15818664,Association,56172,D043564,GeneOrGeneProduct,ChemicalEntity,ANKH,PPi,0,True,1,2030,2053,23,No
+15818664,Association,56172,D002805,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ANKH,chondrocalcinosis,1,True,1,551,523,28,Novel
+22729903,Association,7150,6775,GeneOrGeneProduct,GeneOrGeneProduct,Scl-70,STAT4,1,True,1,1344,1457,113,Novel
+22729903,Association,6775,57819,GeneOrGeneProduct,GeneOrGeneProduct,STAT4,snRNP,0,True,1,1192,1248,56,Novel
+22729903,Association,6775,D007674,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,STAT4,renal symptoms,0,True,1,923,972,49,Novel
+22729903,Positive_Correlation,rs7582694,D007674,SequenceVariant,DiseaseOrPhenotypicFeature,rs7582694,renal symptoms,2,True,1,1466,972,494,Novel
+22729903,Association,D008180,6775,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,SLE,STAT4,0,True,1,954,923,31,No
+22729903,Positive_Correlation,D008180,rs7582694,DiseaseOrPhenotypicFeature,SequenceVariant,SLE,rs7582694,0,True,1,440,399,41,Novel
+25277705,Association,17319,228607,GeneOrGeneProduct,GeneOrGeneProduct,MIF,Mavs,0,True,1,1541,1563,22,No
+25277705,Association,17329,228607,GeneOrGeneProduct,GeneOrGeneProduct,CXCL9,Mavs,0,True,1,1531,1563,32,No
+25277705,Association,50929,228607,GeneOrGeneProduct,GeneOrGeneProduct,IL-22,Mavs,0,True,1,1520,1563,43,No
+25277705,Association,15945,228607,GeneOrGeneProduct,GeneOrGeneProduct,CXCL10,Mavs,0,True,1,1512,1563,51,No
+25277705,Association,14825,228607,GeneOrGeneProduct,GeneOrGeneProduct,CXCL1,Mavs,0,True,1,1499,1563,64,No
+25277705,Association,20302,228607,GeneOrGeneProduct,GeneOrGeneProduct,CCL3,Mavs,0,True,1,1493,1563,70,No
+25277705,Association,20304,228607,GeneOrGeneProduct,GeneOrGeneProduct,CCL5,Mavs,0,True,1,1487,1563,76,No
+25277705,Association,20296,228607,GeneOrGeneProduct,GeneOrGeneProduct,CCL2,Mavs,0,True,1,1481,1563,82,No
+25277705,Association,15978,228607,GeneOrGeneProduct,GeneOrGeneProduct,IFN-g,Mavs,0,True,1,1474,1563,89,No
+25277705,Association,16160,228607,GeneOrGeneProduct,GeneOrGeneProduct,p40,Mavs,0,True,1,1468,1563,95,No
+25277705,Association,16193,228607,GeneOrGeneProduct,GeneOrGeneProduct,IL-6,Mavs,1,True,1,1456,1353,103,No
+25277705,Association,16191,228607,GeneOrGeneProduct,GeneOrGeneProduct,IL-5,Mavs,1,True,1,1656,1563,93,No
+25277705,Association,16189,228607,GeneOrGeneProduct,GeneOrGeneProduct,IL-4,Mavs,1,True,1,1444,1353,91,No
+25277705,Association,16176,228607,GeneOrGeneProduct,GeneOrGeneProduct,IL-1b,Mavs,1,True,1,1437,1353,84,No
+25277705,Association,106759,20315,GeneOrGeneProduct,GeneOrGeneProduct,Trif,CXCL12,0,True,1,1596,1662,66,Novel
+25277705,Association,106759,17319,GeneOrGeneProduct,GeneOrGeneProduct,Trif,MIF,1,True,1,1596,1541,55,Novel
+25277705,Association,106759,15978,GeneOrGeneProduct,GeneOrGeneProduct,Trif,IFN-g,0,True,1,1596,1691,95,Novel
+25277705,Association,106759,16191,GeneOrGeneProduct,GeneOrGeneProduct,Trif,IL-5,0,True,1,1596,1656,60,Novel
+25277705,Association,106759,16176,GeneOrGeneProduct,GeneOrGeneProduct,Trif,IL-1b,0,True,1,1596,1649,53,Novel
+25277705,Association,106759,16878,GeneOrGeneProduct,GeneOrGeneProduct,Trif,LIF,0,True,1,1596,1675,79,Novel
+25277705,Association,6320,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SCGF-b,infection,1,True,1,1196,1287,91,Novel
+25277705,Association,6387,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CXCL12,infection,1,True,1,1155,1287,132,Novel
+25277705,Association,10850,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CCL27,infection,1,True,1,1148,1287,139,Novel
+25277705,Association,4254,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SCF,infection,1,True,1,1142,1287,145,Novel
+25277705,Association,4282,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MIF,infection,1,True,1,1118,1287,169,Novel
+25277705,Association,23586,6320,GeneOrGeneProduct,GeneOrGeneProduct,retinoic acid-inducible gene-1,SCGF-b,5,True,1,1711,1196,515,Novel
+25277705,Association,23586,6387,GeneOrGeneProduct,GeneOrGeneProduct,retinoic acid-inducible gene-1,CXCL12,5,True,1,1711,1155,556,Novel
+25277705,Association,23586,10850,GeneOrGeneProduct,GeneOrGeneProduct,retinoic acid-inducible gene-1,CCL27,5,True,1,1711,1148,563,Novel
+25277705,Association,23586,4254,GeneOrGeneProduct,GeneOrGeneProduct,retinoic acid-inducible gene-1,SCF,5,True,1,1711,1142,569,Novel
+25277705,Association,23586,4282,GeneOrGeneProduct,GeneOrGeneProduct,retinoic acid-inducible gene-1,MIF,5,True,1,1711,1118,593,Novel
+25277705,Association,23586,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,RIG-I,infection,0,True,1,2345,2319,26,Novel
+25277705,Association,23586,3976,GeneOrGeneProduct,GeneOrGeneProduct,RIG-I,LIF,1,True,1,2345,2383,38,Novel
+25277705,Negative_Correlation,3976,D055370,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,LIF,lung injury,0,True,1,2383,2410,27,Novel
+25277705,Association,3976,D007239,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,LIF,infection,1,True,1,2383,2319,64,Novel
+25277705,Positive_Correlation,3976,D018357,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Leukemia inhibitory factor,respiratory syncytial viral infection,0,True,0,0,52,52,Novel
+25277705,Positive_Correlation,D018357,106759,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV infection,TIR-domain-containing adapter-inducing interferon-b,1,True,1,335,568,233,Novel
+25277705,Positive_Correlation,D018357,228607,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV infection,Mavs,1,True,1,930,674,256,No
+25277705,Positive_Correlation,D018357,6320,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV-infected,stem cell growth factor beta,0,True,1,969,1166,197,Novel
+25277705,Positive_Correlation,D018357,6387,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV-infected,CXCL12,0,True,1,969,1155,186,Novel
+25277705,Positive_Correlation,D018357,10850,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV-infected,CCL27,0,True,1,969,1148,179,Novel
+25277705,Positive_Correlation,D018357,4254,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV-infected,stem cell factor,0,True,1,969,1124,155,Novel
+25277705,Positive_Correlation,D018357,4282,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV-infected,migration inhibitory factor,0,True,1,969,1089,120,Novel
+25277705,Association,D018357,23586,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,RSV infection,RIG-I,0,True,1,2240,2345,105,Novel
+25277705,Negative_Correlation,16878,D055370,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,LIF,lung injury,0,True,1,2383,2410,27,Novel
+25277705,Association,16878,D018357,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,LIF,RSV infection,0,True,1,1978,2004,26,Novel
+15130900,Association,D003520,D014890,ChemicalEntity,DiseaseOrPhenotypicFeature,cyclophosphamide,Wegener's granulomatosis,0,True,1,178,213,35,Novel
+15130900,Positive_Correlation,D003520,D001749,ChemicalEntity,DiseaseOrPhenotypicFeature,cyclophosphamide,bladder cancer,0,True,1,623,644,21,Novel
+18257781,Positive_Correlation,c|DEL|IVS21-2|AG,D007690,SequenceVariant,DiseaseOrPhenotypicFeature,IVS21-2delAG,ADPKD,1,True,1,783,391,392,Novel
+18257781,Association,D007690,5311,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,autosomal dominant polycystic kidney disease,PKD2,0,True,0,87,49,38,No
+18257781,Association,D007690,5310,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,ADPKD,polycystins 1,0,True,1,191,231,40,No
+18257781,Positive_Correlation,rs75762896,D007690,SequenceVariant,DiseaseOrPhenotypicFeature,p.F482C,ADPKD,1,True,1,1535,1700,165,Novel
+20534762,Association,D003409,7252,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,congenital hypothyroidism,TSH-beta,0,True,1,186,157,29,Novel
+20534762,Association,D003409,p|SUB|C|88|Y,DiseaseOrPhenotypicFeature,SequenceVariant,congenital central hypothyroidism,C88Y,5,True,1,444,1209,765,Novel
+20534762,Association,D003409,c|SUB|G|323|A,DiseaseOrPhenotypicFeature,SequenceVariant,congenital central hypothyroidism,G for A at cDNA nucleotide position 323,5,True,1,444,1153,709,Novel
+20534762,Association,D003409,p|FS|C|105|V|114,DiseaseOrPhenotypicFeature,SequenceVariant,congenital central hypothyroidism,C105Vfs114X,5,True,1,444,1075,631,Novel
+20534762,Association,D003409,c|DEL|313|T,DiseaseOrPhenotypicFeature,SequenceVariant,congenital central hypothyroidism,313delT,5,True,1,444,1066,622,Novel
+20534762,Association,D003409,c|SUB|G||A,DiseaseOrPhenotypicFeature,SequenceVariant,congenital central hypothyroidism,G to A,1,True,1,444,559,115,Novel
+20534762,Association,7252,D000740,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,TSH-beta,anemia,0,True,1,395,515,120,Novel
+20534762,Association,D000740,p|SUB|C|88|Y,DiseaseOrPhenotypicFeature,SequenceVariant,anemia,C88Y,2,True,1,1833,1519,314,Novel
+20534762,Association,D000740,c|SUB|G|323|A,DiseaseOrPhenotypicFeature,SequenceVariant,anemia,G for A at cDNA nucleotide position 323,5,True,1,515,1153,638,Novel
+20534762,Association,D000740,p|FS|C|105|V|114,DiseaseOrPhenotypicFeature,SequenceVariant,anemia,C105Vfs114X,5,True,1,515,1075,560,Novel
+20534762,Association,D000740,c|DEL|313|T,DiseaseOrPhenotypicFeature,SequenceVariant,anemia,313delT,5,True,1,515,1066,551,Novel
+20534762,Association,D000740,c|SUB|G||A,DiseaseOrPhenotypicFeature,SequenceVariant,anemia,G to A,1,True,1,515,559,44,Novel
+16970763,Association,c|DEL||14,D012178,SequenceVariant,DiseaseOrPhenotypicFeature,14-bp deletion,ROP,1,True,1,1223,1195,28,Novel
+16970763,Association,p|SUB|H|43|R,C537849,SequenceVariant,DiseaseOrPhenotypicFeature,His43Arg,Norrie disease,0,True,1,994,1023,29,Novel
+16970763,Association,p|SUB|L|103|V,D000080345,SequenceVariant,DiseaseOrPhenotypicFeature,Leu103Val,FEVR,0,True,1,960,977,17,Novel
+16970763,Association,4693,D012178,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NDP,ROP,0,True,1,1145,1195,50,Novel
+16970763,Association,4693,D000080345,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NDP,FEVR,0,True,1,936,977,41,Novel
+16970763,Association,4693,C537849,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NDP,Norrie disease,0,True,1,208,192,16,Novel
+19207031,Association,3479,2688,GeneOrGeneProduct,GeneOrGeneProduct,IGF,GH,0,True,1,1786,1783,3,Novel
+19207031,Negative_Correlation,2688,D004393,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GH,GHD,0,True,1,1676,1682,6,No
+19276632,Association,rs2293783,D012734,SequenceVariant,DiseaseOrPhenotypicFeature,c.1284T>C,DSD,4,True,1,1391,767,624,Novel
+19276632,Association,rs2293783,D002972,SequenceVariant,DiseaseOrPhenotypicFeature,c.1284T>C,cleft palate,4,True,1,1391,724,667,Novel
+19276632,Association,rs61753348,D012734,SequenceVariant,DiseaseOrPhenotypicFeature,c.1272C>T,DSD,4,True,1,1365,767,598,Novel
+19276632,Association,rs61753348,D002972,SequenceVariant,DiseaseOrPhenotypicFeature,c.1272C>T,cleft palate,4,True,1,1365,724,641,Novel
+19276632,Association,rs72667003,D012734,SequenceVariant,DiseaseOrPhenotypicFeature,c.262G>A,DSD,3,True,1,1233,767,466,Novel
+19276632,Association,rs72667003,D002972,SequenceVariant,DiseaseOrPhenotypicFeature,c.262G>A,cleft palate,3,True,1,1233,724,509,Novel
+19276632,Association,D012734,c|SUB|G|*25|A,DiseaseOrPhenotypicFeature,SequenceVariant,DSD,25*G>A,2,True,1,767,1159,392,Novel
+19276632,Association,D012734,c|DUP|97|GCC|9-10,DiseaseOrPhenotypicFeature,SequenceVariant,DSD,c.97GCC[9]+[10],2,True,1,767,1092,325,Novel
+19276632,Association,D012734,c|DUP||GCC|,DiseaseOrPhenotypicFeature,SequenceVariant,DSD,duplication of GCC,2,True,1,767,1072,305,Novel
+19276632,Association,D012734,2295,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,disorders of sex development,FOXF2,0,True,0,44,21,23,No
+19276632,Negative_Correlation,D012734,D000728,DiseaseOrPhenotypicFeature,ChemicalEntity,disorders of sexual differentiation,androgen,0,True,1,128,182,54,No
+19276632,Association,D002972,c|SUB|G|*25|A,DiseaseOrPhenotypicFeature,SequenceVariant,cleft palate,25*G>A,2,True,1,724,1159,435,Novel
+19276632,Association,D002972,c|DUP|97|GCC|9-10,DiseaseOrPhenotypicFeature,SequenceVariant,cleft palate,c.97GCC[9]+[10],2,True,1,724,1092,368,Novel
+19276632,Association,D002972,c|DUP||GCC|,DiseaseOrPhenotypicFeature,SequenceVariant,cleft palate,duplication of GCC,2,True,1,724,1072,348,Novel
+19276632,Association,D002972,2295,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cleft palate,FOXF2,0,True,1,640,681,41,No
+19276632,Association,14238,C537540,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Foxf2,hypoplasia of the genital tubercle,0,True,1,450,516,66,No
+19276632,Association,14238,D002972,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Foxf2,cleft palate,0,True,1,450,483,33,No
+21219851,Association,D004535,1281,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,vEDS,COL3A1,1,True,1,971,1017,46,No
+21219851,Positive_Correlation,D004535,rs2271683,DiseaseOrPhenotypicFeature,SequenceVariant,vEDS,rs2271683,3,True,1,971,1456,485,No
+21219851,Positive_Correlation,D004535,rs1801184,DiseaseOrPhenotypicFeature,SequenceVariant,vEDS,rs1801184,3,True,1,971,1437,466,No
+21219851,Positive_Correlation,D004535,rs1800255,DiseaseOrPhenotypicFeature,SequenceVariant,vEDS,rs1800255,3,True,1,971,1422,451,No
+21219851,Positive_Correlation,D004535,c|SUB|C|2992|T,DiseaseOrPhenotypicFeature,SequenceVariant,vEDS,c.2992C>T,2,True,1,971,1220,249,Novel
+21219851,Positive_Correlation,D004535,c|DEL|2187|A,DiseaseOrPhenotypicFeature,SequenceVariant,vEDS,c.2187delA,2,True,1,971,1181,210,Novel
+23069675,Association,266777,D020925,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NP1,HI neuronal injury,0,True,1,311,378,67,Novel
+23069675,Association,12367,D009410,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,caspase-3,neuronal death,0,True,1,2025,2101,76,Novel
+23069675,Association,13063,D009410,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Cyt C,neuronal death,0,True,1,2007,2101,94,Novel
+23069675,Association,12028,12367,GeneOrGeneProduct,GeneOrGeneProduct,Bax,caspase-3,0,True,1,2170,2219,49,Novel
+23069675,Association,12028,13063,GeneOrGeneProduct,GeneOrGeneProduct,Bax,Cyt C,0,True,1,2170,2209,39,Novel
+23069675,Association,12028,D009410,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Bax,neuronal death,1,True,1,2170,2101,69,Novel
+23069675,Association,12015,12367,GeneOrGeneProduct,GeneOrGeneProduct,Bad,caspase-3,1,True,1,1462,1411,51,Novel
+23069675,Association,12015,13063,GeneOrGeneProduct,GeneOrGeneProduct,Bad,Cyt C,0,True,1,2166,2209,43,Novel
+23069675,Association,12015,D009410,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Bad,neuronal death,1,True,1,2166,2101,65,Novel
+23069675,Association,19211,56637,GeneOrGeneProduct,GeneOrGeneProduct,PTEN,GSK-3b,0,True,1,932,1027,95,Novel
+23069675,Association,19211,11651,GeneOrGeneProduct,GeneOrGeneProduct,PTEN,Akt,0,True,1,932,1010,78,Novel
+23069675,Association,18164,D009410,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NP1,neuronal death,1,True,1,2159,2101,58,Novel
+23069675,Association,18164,12028,GeneOrGeneProduct,GeneOrGeneProduct,NP1,Bax,0,True,1,2159,2170,11,Novel
+23069675,Association,18164,12015,GeneOrGeneProduct,GeneOrGeneProduct,NP1,Bad,0,True,1,2159,2166,7,Novel
+23069675,Association,18164,D020925,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,neuronal pentraxin 1,hypoxic-ischemic neuronal injury,0,True,0,17,63,46,Novel
+25874935,Negative_Correlation,D002545,5274,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cerebral ischemic,NSP,0,True,1,183,133,50,No
+25874935,Negative_Correlation,D002545,116459,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,cerebral ischemic,NSP,0,True,1,183,133,50,No
+25874935,Negative_Correlation,84351,116459,GeneOrGeneProduct,GeneOrGeneProduct,IKKBalpha/beta,NSP,0,True,1,1454,1566,112,Novel
+25874935,Negative_Correlation,309361,116459,GeneOrGeneProduct,GeneOrGeneProduct,IKKBalpha/beta,NSP,0,True,1,1454,1566,112,Novel
+25874935,Positive_Correlation,C118258,116459,ChemicalEntity,GeneOrGeneProduct,sc3060,NSP,0,True,1,1170,1216,46,Novel
+25874935,Negative_Correlation,309165,C118258,GeneOrGeneProduct,ChemicalEntity,NF-kappaB,sc3060,0,True,1,1142,1170,28,No
+25874935,Negative_Correlation,D009569,116459,ChemicalEntity,GeneOrGeneProduct,nitric oxide,NSP,0,True,1,823,803,20,Novel
+25874935,Negative_Correlation,116459,D007511,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NSP,ischemic,0,True,1,1914,1921,7,Novel
+25874935,Negative_Correlation,116459,24533,GeneOrGeneProduct,GeneOrGeneProduct,NSP,lactate dehydrogenase,0,True,1,585,635,50,Novel
+25874935,Negative_Correlation,24835,116459,GeneOrGeneProduct,GeneOrGeneProduct,TNF-alpha,NSP,0,True,1,845,866,21,Novel
+28846666,Association,4790,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,NF-kappaB,GDM,0,True,1,1596,1715,119,Novel
+28846666,Association,3586,D052439,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-10,disordered lipid and glucose metabolisms,0,True,1,2028,2121,93,Novel
+28846666,Association,3586,D044882,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-10,disordered lipid and glucose metabolisms,0,True,1,2028,2121,93,Novel
+28846666,Association,3586,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-10,GDM,0,True,1,2028,2055,27,Novel
+28846666,Association,3576,D052439,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-8,disordered lipid and glucose metabolisms,0,True,1,2013,2121,108,Novel
+28846666,Association,3576,D044882,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-8,disordered lipid and glucose metabolisms,0,True,1,2013,2121,108,Novel
+28846666,Association,3576,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-8,GDM,0,True,1,2013,2055,42,Novel
+28846666,Association,3569,D052439,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-6,disordered lipid and glucose metabolisms,0,True,1,2023,2121,98,Novel
+28846666,Association,3569,D044882,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-6,disordered lipid and glucose metabolisms,0,True,1,2023,2121,98,Novel
+28846666,Association,3569,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL-6,GDM,0,True,1,2023,2055,32,Novel
+28846666,Association,1401,D052439,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CRP,disordered lipid and glucose metabolisms,0,True,1,2002,2121,119,Novel
+28846666,Association,1401,D044882,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CRP,disordered lipid and glucose metabolisms,0,True,1,2002,2121,119,Novel
+28846666,Association,1401,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CRP,GDM,0,True,1,2002,2055,53,Novel
+28846666,Association,D007249,3553,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,IL-1b,0,True,1,1509,1637,128,Novel
+28846666,Association,D007249,4790,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,NF-kappaB,0,True,1,1509,1596,87,Novel
+28846666,Association,D007249,3586,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,IL-10,0,True,1,1509,1568,59,Novel
+28846666,Association,D007249,3576,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,IL-8,0,True,1,1509,1557,48,Novel
+28846666,Association,D007249,3569,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,IL-6,0,True,1,1509,1551,42,Novel
+28846666,Association,D007249,1401,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Inflammatory,CRP,0,True,1,1509,1546,37,Novel
+28846666,Association,D007249,7124,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,inflammation,TNF-alpha,0,True,1,671,643,28,Novel
+28846666,Association,rs1799724,D007249,SequenceVariant,DiseaseOrPhenotypicFeature,-857C/T,inflammation,0,True,1,653,671,18,Novel
+28846666,Association,rs1799724,D052439,SequenceVariant,DiseaseOrPhenotypicFeature,-857C/T,disordered lipid and glucose metabolisms,0,True,1,1986,2121,135,Novel
+28846666,Association,rs1799724,D044882,SequenceVariant,DiseaseOrPhenotypicFeature,-857C/T,disordered lipid and glucose metabolisms,0,True,1,1986,2121,135,Novel
+28846666,Positive_Correlation,rs1799724,D016640,SequenceVariant,DiseaseOrPhenotypicFeature,-857CT,GDM,0,True,1,1197,1258,61,Novel
+28846666,Association,7124,D052439,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,TNF-alpha,disordered lipid and glucose metabolisms,0,True,1,1976,2121,145,Novel
+28846666,Association,7124,D044882,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,TNF-alpha,disordered lipid and glucose metabolisms,0,True,1,1976,2121,145,Novel
+28846666,Association,7124,D016640,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,TNF-alpha,GDM,0,True,1,1187,1258,71,Novel
+28846666,Association,D016640,5919,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,chemerin,1,True,1,2055,1889,166,Novel
+28846666,Association,D016640,5950,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,RBP-4,1,True,1,1715,1882,167,Novel
+28846666,Association,D016640,10135,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,visfatin,1,True,1,1715,1872,157,Novel
+28846666,Association,D016640,9370,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,adipokines,1,True,1,1258,1141,117,Novel
+28846666,Association,D016640,3952,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,adipokines,1,True,1,1258,1141,117,Novel
+28846666,Association,D016640,8660,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,IRS-2,1,True,1,1715,1844,129,Novel
+28846666,Association,D016640,3667,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,IRS-1,1,True,1,1715,1837,122,Novel
+28846666,Association,D016640,3553,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,IL-1b,0,True,1,1715,1637,78,Novel
+28846666,Association,D016640,2171,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,FABP-5,1,True,1,2055,1956,99,Novel
+28846666,Association,D016640,2167,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,FABP-4,1,True,1,2055,1944,111,Novel
+28846666,Association,D016640,2170,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,FABP-3,1,True,1,2055,1936,119,Novel
+28846666,Association,D016640,2168,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,FABP-1,1,True,1,2055,1928,127,Novel
+28846666,Association,D016640,4023,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,LPL,1,True,1,2055,1923,132,Novel
+28846666,Association,D016640,9388,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,EL,1,True,1,2055,1919,136,Novel
+28846666,Association,D016640,10999,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,FATP-4,1,True,1,2055,1911,144,Novel
+28846666,Association,D016640,4925,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,GDM,nesfatin-1,1,True,1,2055,1899,156,Novel
+15459975,Association,54434,D017499,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SSH1,DSAP,1,True,1,983,977,6,Novel
+15459975,Association,p|SUB|S|63|N,D017499,SequenceVariant,DiseaseOrPhenotypicFeature,p.Ser63Asn,DSAP,0,True,1,734,977,243,Novel
+15459975,Association,p|FS|P|63|P|54,D017499,SequenceVariant,DiseaseOrPhenotypicFeature,p.Pro27ProfsX54,DSAP,0,True,1,899,977,78,Novel
+15459975,Association,p|FS|S|19|C|24,D017499,SequenceVariant,DiseaseOrPhenotypicFeature,p.Ser19CysfsX24,DSAP,0,True,1,791,977,186,Novel
+16330669,Association,1029,D008223,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CDKN2A,lymphoma,0,True,1,1651,1684,33,Novel
+16330669,Association,D016403,27099,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCLBCL,NSG-x,1,True,1,1286,1202,84,Novel
+16330669,Association,D016403,1030,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCLBCL,CDKN2B,1,True,1,1286,1190,96,Novel
+16330669,Association,D016403,1029,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCLBCL,CDKN2A,0,True,1,1430,1394,36,Novel
+16330669,Association,D016403,10892,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCLBCL,MALT1,0,True,1,956,1087,131,Novel
+16330669,Association,D016403,596,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCLBCL,BCL-2,0,True,1,956,1077,121,Novel
+16330669,Association,D008224,5966,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PCFCL,c-REL,1,True,1,775,899,124,Novel
+19208385,Association,1278,D009140,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,collagen type I alpha 2,abnormal limb development,0,True,1,787,838,51,Novel
+19208385,Association,1278,D020300,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,collagen type I alpha 2,intracranial bleeding,0,True,1,787,868,81,Novel
+19208385,Association,1278,D010013,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,COL1A2,OI,0,True,1,596,536,60,Novel
+19208385,Association,1278,C536044,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,COL1A2,Osteogenesis imperfecta type III,0,True,0,120,0,120,Novel
+19208385,Association,D059327,1278,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,brachydactyly,COL1A2,0,True,0,66,120,54,Novel
+19681452,Positive_Correlation,D000431,D002545,ChemicalEntity,DiseaseOrPhenotypicFeature,ethanol,cerebral hypoperfusion,0,True,1,599,642,43,Novel
+19681452,Positive_Correlation,D000431,D012131,ChemicalEntity,DiseaseOrPhenotypicFeature,ethanol,respiratory dysfunction,0,True,1,599,549,50,Novel
+19681452,Positive_Correlation,D000431,D001145,ChemicalEntity,DiseaseOrPhenotypicFeature,ethanol,cardiac arrhythmia,0,True,1,599,527,72,Novel
+19681452,Positive_Correlation,D000431,D020520,ChemicalEntity,DiseaseOrPhenotypicFeature,alcohol,globus pallidus infarctions,1,True,1,269,318,49,Novel
+19681452,Positive_Correlation,D000431,D002543,ChemicalEntity,DiseaseOrPhenotypicFeature,alcohol,haemorrhagic infarction of the globus pallidus,0,True,0,75,10,65,Novel
+19681452,Positive_Correlation,D020520,D003932,DiseaseOrPhenotypicFeature,ChemicalEntity,basal ganglia infarcts,heroin,1,True,1,395,377,18,No
+19681452,Positive_Correlation,D003042,D020521,ChemicalEntity,DiseaseOrPhenotypicFeature,Cocaine,ischemic and haemorrhagic stroke,0,True,1,97,131,34,No
+19681452,Positive_Correlation,D003042,D002544,ChemicalEntity,DiseaseOrPhenotypicFeature,Cocaine,ischemic and haemorrhagic stroke,0,True,1,97,131,34,No
+19681452,Positive_Correlation,D003042,D002545,ChemicalEntity,DiseaseOrPhenotypicFeature,cocaine,cerebral hypoperfusion,0,True,1,584,642,58,Novel
+19681452,Positive_Correlation,D003042,D012131,ChemicalEntity,DiseaseOrPhenotypicFeature,cocaine,respiratory dysfunction,0,True,1,584,549,35,Novel
+19681452,Positive_Correlation,D003042,D001145,ChemicalEntity,DiseaseOrPhenotypicFeature,cocaine,cardiac arrhythmia,0,True,1,584,527,57,Novel
+19681452,Positive_Correlation,D003042,D020520,ChemicalEntity,DiseaseOrPhenotypicFeature,cocaine,globus pallidus infarctions,1,True,1,292,318,26,Novel
+19681452,Positive_Correlation,D003042,D002543,ChemicalEntity,DiseaseOrPhenotypicFeature,cocaine,haemorrhagic infarction of the globus pallidus,0,True,0,63,10,53,Novel
+20709368,Association,rs2066865,D009203,SequenceVariant,DiseaseOrPhenotypicFeature,rs2066865,myocardial infarction,0,True,1,503,566,63,No
+20709368,Association,rs2066865,D020246,SequenceVariant,DiseaseOrPhenotypicFeature,rs2066865,deep venous thrombosis,0,True,1,503,539,36,No
+20709368,Association,2266,D009203,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FGG,myocardial infarction,0,True,1,489,566,77,No
+20709368,Association,2266,D020246,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FGG,deep venous thrombosis,0,True,1,489,539,50,No
+21879313,Association,D008055,D012254,ChemicalEntity,ChemicalEntity,lipid,RB,0,True,1,769,836,67,No
+21879313,Association,D008055,3439,ChemicalEntity,GeneOrGeneProduct,lipid,pegylated interferon,0,True,1,324,366,42,No
+21879313,Association,D006526,p|Allele|R|70,DiseaseOrPhenotypicFeature,SequenceVariant,HCV infection,Arg70,2,True,1,1709,1342,367,Novel
+21879313,Association,D006526,338,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,HCV infection,apoB-100,1,True,1,1709,1745,36,Novel
+21879313,Association,D006526,282617,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,HCV G1b infection,IL28B,1,True,1,932,1085,153,Novel
+21879313,Association,D006526,rs8099917,DiseaseOrPhenotypicFeature,SequenceVariant,HCV G1b infection,rs8099917,1,True,1,932,1047,115,Novel
+21879313,Positive_Correlation,D008078,p|Allele|R|70,ChemicalEntity,SequenceVariant,LDL cholesterol,Arg70,0,True,1,1291,1342,51,Novel
+21879313,Association,D008078,D006526,ChemicalEntity,DiseaseOrPhenotypicFeature,LDL cholesterol,HCV infection,0,True,1,1578,1709,131,Novel
+21879313,Negative_Correlation,D012254,D006526,ChemicalEntity,DiseaseOrPhenotypicFeature,RBV,HCV genotype 1b infection,0,True,1,634,672,38,No
+21879313,Negative_Correlation,D012254,D006521,ChemicalEntity,DiseaseOrPhenotypicFeature,RBV,chronic hepatitis,0,True,1,634,649,15,No
+21879313,Negative_Correlation,3439,D006526,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PEG-IFN,HCV genotype 1b infection,0,True,1,626,672,46,No
+21879313,Negative_Correlation,3439,D006521,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PEG-IFN,chronic hepatitis,0,True,1,626,649,23,No
+21879313,Cotreatment,3439,D012254,GeneOrGeneProduct,ChemicalEntity,PEG-IFN,RBV,0,True,1,403,411,8,No
+21879313,Association,338,D008078,GeneOrGeneProduct,ChemicalEntity,apoB-100,low-density lipoprotein (LDL) cholesterol,0,True,1,1137,1150,13,Novel
+21879313,Association,282617,D008078,GeneOrGeneProduct,ChemicalEntity,IL28B,low-density lipoprotein (LDL) cholesterol,0,True,1,1085,1150,65,Novel
+21879313,Association,282617,D006521,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IL28B,chronic hepatitis,0,True,1,504,649,145,No
+21879313,Association,282617,D012254,GeneOrGeneProduct,ChemicalEntity,interleukin 28B,RBV,0,True,1,487,411,76,No
+21879313,Association,282617,3439,GeneOrGeneProduct,GeneOrGeneProduct,interleukin 28B,PEG-IFN,0,True,1,487,403,84,No
+21879313,Association,282617,338,GeneOrGeneProduct,GeneOrGeneProduct,IL28B,apoB-100,0,True,1,1085,1137,52,Novel
+21879313,Positive_Correlation,rs8099917,D008078,SequenceVariant,ChemicalEntity,rs8099917,LDL cholesterol,0,True,1,1423,1506,83,Novel
+21879313,Association,D019698,338,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,chronic hepatitis C,apolipoprotein B-100,0,True,0,190,152,38,Novel
+21879313,Association,D019698,282617,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,chronic hepatitis C,IL28B,0,True,0,190,28,162,No
+21879313,Association,D019698,rs8099917,DiseaseOrPhenotypicFeature,SequenceVariant,chronic hepatitis C,rs8099917,0,True,0,190,9,181,Novel
+27798239,Association,55361,60,GeneOrGeneProduct,GeneOrGeneProduct,PI4KIIa,actin,0,True,1,483,538,55,Novel
+27798239,Association,55361,1213,GeneOrGeneProduct,GeneOrGeneProduct,PI4KIIa,clathrin,2,True,1,483,332,151,No
+27798239,Association,55361,D008055,GeneOrGeneProduct,ChemicalEntity,PI4KII,lipid,0,True,1,167,198,31,No
+27798239,Association,55361,C037178,GeneOrGeneProduct,ChemicalEntity,PI4KII,phosphatidylinositol 4-phosphate,0,True,1,167,204,37,Novel
+27798239,Association,C037178,4323,ChemicalEntity,GeneOrGeneProduct,PI(4)P,MT1-MMP,0,True,1,1507,1529,22,Novel
+27798239,Association,4323,338382,GeneOrGeneProduct,GeneOrGeneProduct,MT1-MMP,Rab7,0,True,1,954,1019,65,Novel
+27798239,Association,4323,5868,GeneOrGeneProduct,GeneOrGeneProduct,MT1-MMP,Rab5,0,True,1,954,1010,56,Novel
+27798239,Association,4323,4218,GeneOrGeneProduct,GeneOrGeneProduct,MT1-MMP,Rab8,0,True,1,954,1069,115,Novel
+27798239,Association,55300,60,GeneOrGeneProduct,GeneOrGeneProduct,PI4KIIb,actin,1,True,1,569,538,31,Novel
+27798239,Negative_Correlation,55300,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PI4KIIb,cancers,0,True,1,1295,1334,39,Novel
+27798239,Association,55300,1213,GeneOrGeneProduct,GeneOrGeneProduct,PI4KIIb,clathrin,2,True,1,495,332,163,No
+27798239,Association,55300,D008055,GeneOrGeneProduct,ChemicalEntity,PI4KII,lipid,0,True,1,167,198,31,No
+27798239,Association,55300,4218,GeneOrGeneProduct,GeneOrGeneProduct,PI4KIIb,Rab8,1,True,1,1088,1069,19,Novel
+27798239,Association,55300,C037178,GeneOrGeneProduct,ChemicalEntity,PI4KIIb,PI(4)P,1,True,1,804,775,29,Novel
+27798239,Association,55300,4323,GeneOrGeneProduct,GeneOrGeneProduct,PI4KII,MT1-MMP,1,True,1,695,672,23,Novel
+27993978,Negative_Correlation,D060172,268697,ChemicalEntity,GeneOrGeneProduct,morpholino,cyclin B1,0,True,1,392,423,31,Novel
+27993978,Association,268697,56371,GeneOrGeneProduct,GeneOrGeneProduct,cyclin B1,Cdh1,0,True,1,992,986,6,Novel
+27993978,Association,26886,56371,GeneOrGeneProduct,GeneOrGeneProduct,CenpH,Cdh1,0,True,1,677,640,37,Novel
+27993978,Negative_Correlation,26886,D060172,GeneOrGeneProduct,ChemicalEntity,CenpH,morpholino,0,True,1,383,392,9,No
+27993978,Positive_Correlation,26886,268697,GeneOrGeneProduct,GeneOrGeneProduct,CenpH,cyclin B1,0,True,1,560,575,15,Novel
+15111599,Association,p|DEL|91|G,C565137,SequenceVariant,DiseaseOrPhenotypicFeature,DeltaG91,autosomal dominant congenital nuclear lactescent cataract,0,True,1,1311,1364,53,Novel
+15111599,Association,c|DEL|279|GAG,C565137,SequenceVariant,DiseaseOrPhenotypicFeature,279delGAG,congenital nuclear lactescent cataract,2,True,1,1002,749,253,Novel
+15111599,Association,c|DEL||3,C565137,SequenceVariant,DiseaseOrPhenotypicFeature,3-bp deletion,congenital nuclear lactescent cataract,2,True,1,977,749,228,Novel
+15111599,Association,c|SUB|G|IVS3+1|A,C535342,SequenceVariant,DiseaseOrPhenotypicFeature,IVS3+1G/A,zonular cataract,0,True,1,1442,1489,47,Novel
+15111599,Association,C535342,1411,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,zonular cataract,CRYBA3/A1,1,True,1,1489,1332,157,Novel
+15111599,Association,1411,C565137,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CRYBA3/A1,autosomal dominant congenital nuclear lactescent cataract,0,True,1,1332,1364,32,Novel
+15820770,Association,p|SUB|T||K,D002117,SequenceVariant,ChemicalEntity,threonine for lysine,1.25(OH)2D3,1,True,1,476,557,81,No
+15820770,Association,p|SUB|T|420|K,D002117,SequenceVariant,ChemicalEntity,ACG-->AAG substitution in codon 420,1.25(OH)2D3,1,True,1,416,557,141,No
+15820770,Association,p|SUB|D|416|E,D002117,SequenceVariant,ChemicalEntity,GAT-->GAG substitution replaces aspartic acid by glutamic acid in codon 416,1.25(OH)2D3,1,True,1,335,181,154,No
+15820770,Association,D014807,D003922,ChemicalEntity,DiseaseOrPhenotypicFeature,vitamin D,type 1 diabetes,0,True,1,1395,1451,56,Novel
+15820770,Association,5798,D003920,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IA-2,diabetic,0,True,1,1207,1173,34,Novel
+15820770,Association,5798,D003922,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,IA-2,type 1 diabetes,0,True,0,61,84,23,No
+15820770,Association,2638,D002117,GeneOrGeneProduct,ChemicalEntity,DBP,1.25(OH)2D3,1,True,1,591,557,34,No
+15820770,Association,2638,D003922,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DBP,type 1 diabetes,0,True,1,591,607,16,No
+15820770,Association,2638,5798,GeneOrGeneProduct,GeneOrGeneProduct,DBP,IA-2,1,True,1,1256,1207,49,No
+16186368,Positive_Correlation,c|DEL||15,C535440,SequenceVariant,DiseaseOrPhenotypicFeature,15-bp deletion,BCD,1,True,1,1677,1639,38,Novel
+16186368,Positive_Correlation,rs199476200,C535440,SequenceVariant,DiseaseOrPhenotypicFeature,K386T,BCD,3,True,1,884,451,433,Novel
+16186368,Positive_Correlation,rs146494374,C535440,SequenceVariant,DiseaseOrPhenotypicFeature,S482X,BCD,3,True,1,874,451,423,Novel
+16186368,Association,C535440,285440,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,BCD,CYP4V2,0,True,1,1639,1613,26,No
+17511042,Positive_Correlation,D011605,3440,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,psychosis,interferon,1,True,1,354,448,94,Novel
+17511042,Positive_Correlation,D012254,D003866,ChemicalEntity,DiseaseOrPhenotypicFeature,ribavirin,depression,1,True,1,213,309,96,Novel
+17511042,Negative_Correlation,D019698,D012254,DiseaseOrPhenotypicFeature,ChemicalEntity,chronic hepatitis C,ribavirin,0,True,1,164,213,49,No
+17511042,Negative_Correlation,D019698,3440,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,chronic hepatitis C,interferon,0,True,1,164,198,34,No
+17511042,Positive_Correlation,3440,D003866,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,interferon,depression,1,True,1,198,309,111,Novel
+17511042,Cotreatment,3440,D012254,GeneOrGeneProduct,ChemicalEntity,interferon,ribavirin,0,True,1,198,213,15,No
+17511042,Positive_Correlation,D063726,3440,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,psychogenic parasitosis,interferon,0,True,1,407,448,41,Novel
+26110643,Negative_Correlation,795670,386966,GeneOrGeneProduct,GeneOrGeneProduct,Lgl2,ErbB,0,True,1,1795,1826,31,Novel
+26110643,Negative_Correlation,795670,386635,GeneOrGeneProduct,GeneOrGeneProduct,Lgl2,ErbB,0,True,1,1795,1826,31,Novel
+26110643,Negative_Correlation,795670,100006951,GeneOrGeneProduct,GeneOrGeneProduct,lgl2,nrg2a,0,True,1,1738,1759,21,Novel
+26110643,Negative_Correlation,D009369,795670,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,tumor,lgl2,0,True,1,1721,1738,17,No
+26110643,Association,D012871,558006,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,grip1,4,True,1,198,776,578,No
+26110643,Association,D012871,563428,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,fras1,4,True,1,198,769,571,No
+26110643,Association,D012871,565108,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,megf6a,4,True,1,198,927,729,Novel
+26110643,Association,D012871,324381,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,fkbp10b,4,True,1,198,914,716,Novel
+26110643,Association,D012871,569561,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,arhgef25b,4,True,1,198,903,705,Novel
+26110643,Association,D012871,799247,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,capn12,4,True,1,198,811,613,No
+26110643,Association,D012871,559276,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,ahnak,4,True,1,198,804,606,No
+26110643,Association,D012871,554270,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,col4a4,4,True,1,198,796,598,No
+26110643,Association,D012871,30526,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,msxc,4,True,1,198,790,592,No
+26110643,Association,D012871,559150,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,hmcn1,4,True,1,198,783,585,No
+26110643,Association,D012871,100006951,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,Skin disorders,nrg2a,4,True,1,198,823,625,No
+26110643,Association,386966,101910198,GeneOrGeneProduct,GeneOrGeneProduct,ErbB2/3,AKT,0,True,1,1088,1096,8,Novel
+26110643,Association,386635,101910198,GeneOrGeneProduct,GeneOrGeneProduct,ErbB2/3,AKT,0,True,1,1088,1096,8,Novel
+26110643,Association,100006951,101910198,GeneOrGeneProduct,GeneOrGeneProduct,Nrg2a,AKT,0,True,1,1081,1096,15,Novel
+26110643,Association,100006951,386966,GeneOrGeneProduct,GeneOrGeneProduct,Nrg2a,ErbB,0,True,1,1820,1826,6,Novel
+26110643,Association,100006951,386635,GeneOrGeneProduct,GeneOrGeneProduct,Nrg2a,ErbB,0,True,1,1820,1826,6,Novel
+26110643,Association,436725,386966,GeneOrGeneProduct,GeneOrGeneProduct,Trap,ErbB,0,True,0,8,128,120,No
+26110643,Association,436725,386635,GeneOrGeneProduct,GeneOrGeneProduct,Trap,ErbB,0,True,0,8,128,120,No
+26110643,Association,436725,100006951,GeneOrGeneProduct,GeneOrGeneProduct,Trap,Neuregulin 2a,0,True,0,8,108,100,No
+18179903,Positive_Correlation,c|DEL|1177_1178|AA,C536647,SequenceVariant,DiseaseOrPhenotypicFeature,c.1177-1178delAA,fetal akinesia sequence,0,True,1,1050,1136,86,Novel
+18179903,Negative_Correlation,5913,D020294,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,rapsyn,congenital myasthenia,0,True,1,1321,1347,26,Novel
+18179903,Negative_Correlation,5913,C536647,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,RAPSN,fetal akinesia sequence,1,True,1,1173,1136,37,Novel
+18179903,Association,1146,C537377,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CHRNG,MPS,0,True,1,867,840,27,No
+19353688,Association,C563790,5101,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,AUNA1,PCDH9,0,True,1,1119,1151,32,No
+19353688,Association,D003638,5101,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,deafness,PCHD9,0,True,1,1462,1499,37,No
+21126715,Association,D007674,c|INS|783|G,DiseaseOrPhenotypicFeature,SequenceVariant,enlargement of kidneys,783insG,1,True,1,1163,1234,71,Novel
+21126715,Association,D007674,26580,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,enlargement of kidneys,BSCL2,1,True,1,1163,1280,117,Novel
+21126715,Association,D007674,p|FS|I|262||,DiseaseOrPhenotypicFeature,SequenceVariant,enlargement of kidneys,Ile262fs,1,True,1,1163,1243,80,Novel
+21126715,Association,26580,D008607,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BSCL2,intellectual impairment,0,True,1,310,466,156,No
+21126715,Association,26580,D009202,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,BSCL2,cardiomyopathy,0,True,1,310,507,197,No
+21126715,Association,D052497,26580,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,CGL2,BSCL2,0,True,1,344,310,34,Novel
+21126715,Positive_Correlation,D052497,p|FS|I|262||,DiseaseOrPhenotypicFeature,SequenceVariant,congenital generalized lipodystrophy,Ile262fs,0,True,0,21,79,58,Novel
+28068934,Association,p|SUB|E|546|K,D000077277,SequenceVariant,DiseaseOrPhenotypicFeature,E546K,ESCC,0,True,1,484,681,197,No
+28068934,Association,rs104886003,D000077277,SequenceVariant,DiseaseOrPhenotypicFeature,E545K,ESCC,0,True,1,477,681,204,No
+28068934,Association,rs121913273,D000077277,SequenceVariant,DiseaseOrPhenotypicFeature,E542K,ESCC,0,True,1,470,681,211,No
+28068934,Association,rs121913279,D000077277,SequenceVariant,DiseaseOrPhenotypicFeature,H1047L,ESCC,0,True,1,503,681,178,No
+28068934,Association,5290,D000077277,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PIK3CA,ESCC,0,True,1,1844,1878,34,No
+16252083,Association,D001943,rs4987188,DiseaseOrPhenotypicFeature,SequenceVariant,breast cancer,Gly322Asp,0,True,1,911,883,28,Novel
+16252083,Association,rs17217772,D001943,SequenceVariant,DiseaseOrPhenotypicFeature,Asn127Ser,breast cancer,0,True,1,765,911,146,Novel
+16252083,Association,rs17217772,D009369,SequenceVariant,DiseaseOrPhenotypicFeature,Asn127Ser,cancer,0,True,1,765,934,169,Novel
+16252083,Association,4436,D015179,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MMR,colorectal cancer,0,True,1,418,451,33,No
+16252083,Association,4436,D001943,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,HMSH2,breast cancer,0,True,0,46,55,9,Novel
+16252083,Association,4436,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,mismatch repair,cancer initiation,2,True,1,401,221,180,Novel
+16820346,Negative_Correlation,D009589,D003907,ChemicalEntity,ChemicalEntity,NOx,dex,0,True,1,835,857,22,Novel
+16820346,Negative_Correlation,D009573,D003907,ChemicalEntity,ChemicalEntity,nitrite,dex,0,True,1,826,857,31,Novel
+16820346,Negative_Correlation,D009566,D003907,ChemicalEntity,ChemicalEntity,nitrate,dex,1,True,1,818,793,25,Novel
+16820346,Positive_Correlation,D003907,D013481,ChemicalEntity,ChemicalEntity,dex,superoxide,0,True,1,764,737,27,Novel
+16820346,Positive_Correlation,D003907,D006973,ChemicalEntity,DiseaseOrPhenotypicFeature,dex,hypertension,0,True,1,640,652,12,No
+16820346,Negative_Correlation,D000069059,D006973,ChemicalEntity,DiseaseOrPhenotypicFeature,Atorva,hypertension,0,True,1,624,652,28,Novel
+16820346,Negative_Correlation,D000069059,D003907,ChemicalEntity,ChemicalEntity,atorva,dex,0,True,1,480,489,9,Novel
+17003923,Association,5327,D054556,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,tissue plasminogen activator,venous and arterial thromboembolism,999,False,-1,1559,63,-1,Novel
+17003923,Association,1636,D054556,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,angiotensin converting enzyme,venous and arterial thromboembolism,999,False,-1,1376,63,-1,Novel
+17003923,Association,D054556,c|SUB|A|4070|G,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,4070A>G,999,False,-1,63,1140,-1,Novel
+17003923,Association,D054556,c|SUB|G|1691|A,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,1691G>A,999,False,-1,63,1104,-1,Novel
+17003923,Association,D054556,2153,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,factor V,999,False,-1,63,1095,-1,Novel
+17003923,Association,D054556,c|INDEL|675|,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,675 insertion/deletion,999,False,-1,63,1527,-1,Novel
+17003923,Association,D054556,5054,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,plasminogen activator inhibitor 1,999,False,-1,63,1493,-1,Novel
+17003923,Association,D054556,c|SUB|G|1601|A,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,1601G>A,999,False,-1,63,1467,-1,Novel
+17003923,Association,D054556,3026,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,factor VII-activating protease,999,False,-1,63,1436,-1,Novel
+17003923,Association,D054556,c|SUB|G|127|A,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,127G>A,999,False,-1,63,1345,-1,Novel
+17003923,Association,D054556,7056,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,thrombomodulin,999,False,-1,63,1330,-1,Novel
+17003923,Association,D054556,c|SUB|C|536|T,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,536C>T,999,False,-1,63,1322,-1,Novel
+17003923,Association,D054556,7035,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,tissue factor pathway inhibitor,999,False,-1,63,1290,-1,Novel
+17003923,Association,D054556,c|SUB|G|20210|A,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,20210G>A,999,False,-1,63,1255,-1,Novel
+17003923,Association,D054556,2147,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,prothrombin,999,False,-1,63,1243,-1,Novel
+17003923,Association,D054556,c|SUB|G|-455|A,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,-455G>A,999,False,-1,63,1234,-1,Novel
+17003923,Association,D054556,2244,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,beta-fibrinogen,999,False,-1,63,1218,-1,Novel
+17003923,Association,D054556,p|SUB|V|34|L,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,Val34Leu,999,False,-1,63,1208,-1,Novel
+17003923,Association,D054556,2162,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,factor XIII,999,False,-1,63,1196,-1,Novel
+17003923,Association,D054556,p|SUB|R|353|Q,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,Arg353Gln,999,False,-1,63,1185,-1,Novel
+17003923,Association,D054556,2155,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,factor VII,999,False,-1,63,1174,-1,Novel
+17003923,Association,D054556,c|SUB|C|677|T,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,677C>T,999,False,-1,63,1790,-1,Novel
+17003923,Association,D054556,4524,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,methylenetetrahydrofolate reductase,999,False,-1,63,1754,-1,Novel
+17003923,Association,D054556,c|SUB|C|807|T,DiseaseOrPhenotypicFeature,SequenceVariant,venous and arterial thromboembolism,807C>T,999,False,-1,63,1746,-1,Novel
+17003923,Association,D054556,22915,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,venous and arterial thromboembolism,"apolipoprotein E2/E3/E4, glycoprotein Ia",999,False,-1,63,1705,-1,Novel
+17003923,Association,c|SUB|C|677|T,D013923,SequenceVariant,DiseaseOrPhenotypicFeature,677C>T,thromboembolic diseases,0,True,1,1790,1680,110,No
+17003923,Association,4524,D013923,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,methylenetetrahydrofolate reductase,thromboembolic diseases,0,True,1,1754,1680,74,No
+17003923,Association,c|SUB|C|807|T,D013923,SequenceVariant,DiseaseOrPhenotypicFeature,807C>T,thromboembolic diseases,0,True,1,1746,1680,66,No
+17003923,Association,22915,D013923,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,"apolipoprotein E2/E3/E4, glycoprotein Ia",thromboembolic diseases,0,True,1,1705,1680,25,No
+24671324,Positive_Correlation,D001424,D003907,DiseaseOrPhenotypicFeature,ChemicalEntity,bacterial infections,dexamethasone,0,True,1,756,814,58,Novel
+24671324,Positive_Correlation,D001424,D000069286,DiseaseOrPhenotypicFeature,ChemicalEntity,bacterial infections,bortezomib,0,True,1,756,788,32,Novel
+24671324,Negative_Correlation,D000069283,D008258,ChemicalEntity,DiseaseOrPhenotypicFeature,rituximab,Waldenstrom macroglobulinaemia,0,True,1,604,441,163,No
+24671324,Negative_Correlation,D003907,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,dexamethasone,malignancies,0,True,1,158,294,136,No
+24671324,Cotreatment,D003907,D000069283,ChemicalEntity,ChemicalEntity,dexamethasone,rituximab,0,True,1,586,604,18,No
+24671324,Negative_Correlation,D003907,D008258,ChemicalEntity,DiseaseOrPhenotypicFeature,dexamethasone,Waldenstrom macroglobulinaemia,0,True,0,43,101,58,No
+24671324,Negative_Correlation,D000069286,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,Bortezomib,malignancies,0,True,1,133,294,161,No
+24671324,Cotreatment,D000069286,D000069283,ChemicalEntity,ChemicalEntity,bortezomib,rituximab,0,True,1,564,604,40,No
+24671324,Negative_Correlation,D000069286,D008258,ChemicalEntity,DiseaseOrPhenotypicFeature,bortezomib,Waldenstrom macroglobulinaemia,0,True,0,28,101,73,No
+24671324,Cotreatment,D000069286,D003907,ChemicalEntity,ChemicalEntity,bortezomib,dexamethasone,0,True,0,28,43,15,No
+24671324,Positive_Correlation,D019115,D003907,DiseaseOrPhenotypicFeature,ChemicalEntity,Necrotising fasciitis,dexamethasone,0,True,0,0,43,43,Novel
+24671324,Positive_Correlation,D019115,D000069286,DiseaseOrPhenotypicFeature,ChemicalEntity,Necrotising fasciitis,bortezomib,0,True,0,0,28,28,Novel
+16116131,Positive_Correlation,D001058,D004409,ChemicalEntity,DiseaseOrPhenotypicFeature,apomorphine,dyskinetic,0,True,1,473,434,39,Novel
+16116131,Positive_Correlation,D007980,D004409,ChemicalEntity,DiseaseOrPhenotypicFeature,levodopa,dyskinesia,0,True,1,141,158,17,No
+19484664,Association,D001249,1636,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,asthma,angiotensin converting enzyme,0,True,1,226,248,22,No
+26449539,Association,D065626,5465,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,non-alcoholic fatty liver disease,PPARa,0,True,1,2401,2332,69,Novel
+26449539,Positive_Correlation,3458,3437,GeneOrGeneProduct,GeneOrGeneProduct,interferon g,IFIT3,1,True,1,1271,1326,55,No
+26449539,Positive_Correlation,3458,3433,GeneOrGeneProduct,GeneOrGeneProduct,interferon g,IFIT2,1,True,1,1271,1319,48,No
+26449539,Positive_Correlation,3458,3434,GeneOrGeneProduct,GeneOrGeneProduct,interferon g,IFIT1,1,True,1,1271,1312,41,No
+26449539,Positive_Correlation,3458,8519,GeneOrGeneProduct,GeneOrGeneProduct,interferon g,IFITM1,1,True,1,1271,1304,33,No
+26449539,Association,19013,D008055,GeneOrGeneProduct,ChemicalEntity,PPARa,lipid,0,True,1,144,179,35,No
+26449539,Association,D008055,10999,ChemicalEntity,GeneOrGeneProduct,lipid,SLC27A4,0,True,1,940,980,40,No
+26449539,Association,D008055,3992,ChemicalEntity,GeneOrGeneProduct,lipid,FADS1,0,True,1,940,973,33,No
+26449539,Association,D008055,84803,ChemicalEntity,GeneOrGeneProduct,lipid,AGPAT9,0,True,1,940,965,25,No
+26449539,Association,D008055,51703,ChemicalEntity,GeneOrGeneProduct,lipid,ACSL5,0,True,1,940,958,18,No
+26449539,Positive_Correlation,5166,5465,GeneOrGeneProduct,GeneOrGeneProduct,PDK4,PPARa,0,True,1,699,728,29,Novel
+26449539,Positive_Correlation,1374,5465,GeneOrGeneProduct,GeneOrGeneProduct,CPT1A,PPARa,0,True,1,689,652,37,Novel
+26449539,Positive_Correlation,51129,5465,GeneOrGeneProduct,GeneOrGeneProduct,ANGPTL4,PPARa,0,True,1,680,652,28,Novel
+26449539,Positive_Correlation,7436,5465,GeneOrGeneProduct,GeneOrGeneProduct,VLDLR,PPARa,0,True,1,673,652,21,Novel
+26449539,Association,5465,D007249,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PPARa,inflammatory,0,True,1,2332,2309,23,Novel
+26449539,Positive_Correlation,5465,147645,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,VSIG10L,0,True,1,1882,1968,86,Novel
+26449539,Positive_Correlation,5465,771,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,CA12,0,True,1,1882,1959,77,Novel
+26449539,Positive_Correlation,5465,54509,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,RHOF,0,True,1,1882,1953,71,Novel
+26449539,Positive_Correlation,5465,25987,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,TSKU,0,True,1,1882,1947,65,Novel
+26449539,Negative_Correlation,5465,4283,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,chemokines,0,True,1,1192,1222,30,Novel
+26449539,Negative_Correlation,5465,3934,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,LCN2,1,True,1,1560,1395,165,Novel
+26449539,Negative_Correlation,5465,4843,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,NOS2,1,True,1,1560,1385,175,Novel
+26449539,Negative_Correlation,5465,7098,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,TLR3,1,True,1,1560,1379,181,Novel
+26449539,Negative_Correlation,5465,3437,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,IFIT3,2,True,1,1192,1326,134,Novel
+26449539,Negative_Correlation,5465,3433,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,IFIT2,2,True,1,1192,1319,127,Novel
+26449539,Negative_Correlation,5465,3434,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,IFIT1,2,True,1,1192,1312,120,Novel
+26449539,Negative_Correlation,5465,8519,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,IFITM1,2,True,1,1192,1304,112,Novel
+26449539,Association,5465,3458,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,interferon g,1,True,1,1192,1271,79,No
+26449539,Negative_Correlation,5465,6372,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,chemokines,0,True,1,1192,1222,30,Novel
+26449539,Negative_Correlation,5465,6376,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,chemokines,0,True,1,1192,1222,30,Novel
+26449539,Negative_Correlation,5465,6355,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,chemokines,0,True,1,1192,1222,30,Novel
+26449539,Association,5465,D008055,GeneOrGeneProduct,ChemicalEntity,PPARa,lipid,0,True,1,2187,2218,31,Novel
+26449539,Positive_Correlation,5465,1577,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,CYP3A5,0,True,1,906,1025,119,Novel
+26449539,Positive_Correlation,5465,1244,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,ABCC2,0,True,1,906,1018,112,Novel
+26449539,Positive_Correlation,5465,5447,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,POR,0,True,1,906,1013,107,Novel
+26449539,Positive_Correlation,5465,10999,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,SLC27A4,0,True,1,906,980,74,Novel
+26449539,Positive_Correlation,5465,3992,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,FADS1,0,True,1,906,973,67,Novel
+26449539,Positive_Correlation,5465,84803,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,AGPAT9,0,True,1,906,965,59,Novel
+26449539,Positive_Correlation,5465,51703,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,ACSL5,0,True,1,906,958,52,Novel
+26449539,Positive_Correlation,5465,123,GeneOrGeneProduct,GeneOrGeneProduct,PPARa,PLIN2,0,True,1,652,666,14,Novel
+26449539,Positive_Correlation,5465,C006253,GeneOrGeneProduct,ChemicalEntity,PPARa,Wy14643,0,True,1,503,517,14,No
+28481876,Association,5925,1019,GeneOrGeneProduct,GeneOrGeneProduct,Rb,cyclin-dependent kinase 4,0,True,1,978,1008,30,Novel
+28481876,Association,595,5925,GeneOrGeneProduct,GeneOrGeneProduct,cyclin D1,Rb,0,True,1,954,978,24,Novel
+28481876,Association,84515,1019,GeneOrGeneProduct,GeneOrGeneProduct,MCM8,cyclin-dependent kinase 4,1,True,1,1070,1008,62,Novel
+28481876,Association,84515,5925,GeneOrGeneProduct,GeneOrGeneProduct,MCM8,Rb,0,True,1,1070,1103,33,Novel
+28481876,Bind,84515,595,GeneOrGeneProduct,GeneOrGeneProduct,MCM8,cyclin D1,0,True,1,1070,1060,10,Novel
+28481876,Association,84515,D007153,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MCM8,immunodeficiency,1,True,1,943,883,60,No
+28481876,Association,84515,D011471,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MCM8,prostate cancer,0,True,1,519,527,8,Novel
+28481876,Association,84515,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,MCM8,malignancies,1,True,1,416,390,26,Novel
+16731636,Association,24715,24179,GeneOrGeneProduct,GeneOrGeneProduct,renin,angiotensin,0,True,1,168,174,6,No
+16731636,Association,24925,D006984,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,beta-AR,hypertrophy,0,True,1,1368,1423,55,Novel
+16731636,Negative_Correlation,24925,D008790,GeneOrGeneProduct,ChemicalEntity,beta-AR,metoprolol,0,True,1,1078,1097,19,No
+16731636,Association,24925,24179,GeneOrGeneProduct,GeneOrGeneProduct,beta-AR,angiotensinogen,1,True,1,389,458,69,No
+16731636,Positive_Correlation,24925,D007545,GeneOrGeneProduct,ChemicalEntity,beta-AR,isoproterenol,0,True,1,389,406,17,No
+16731636,Association,24179,D006984,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,angiotensinogen,hypertrophy,7,True,1,458,1423,965,Novel
+16731636,Association,24179,D006332,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,angiotensinogen,cardiac hypertrophy,0,True,0,85,31,54,No
+16731636,Association,24179,D007545,GeneOrGeneProduct,ChemicalEntity,angiotensinogen,Iso,1,True,1,458,421,37,Novel
+16731636,Association,D006332,25238,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LV hypertrophy,beta-AR kinase-1,0,True,1,854,966,112,Novel
+16731636,Association,D006332,24925,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LV hypertrophy,beta-AR,0,True,1,854,935,81,Novel
+16731636,Positive_Correlation,D007545,D006332,ChemicalEntity,DiseaseOrPhenotypicFeature,isoproterenol,cardiac hypertrophy,0,True,0,9,31,22,Novel
+16849419,Positive_Correlation,C097949,D053565,ChemicalEntity,DiseaseOrPhenotypicFeature,"1,25-(OH)(2)D",hypercalciuria,0,True,1,309,337,28,No
+16849419,Positive_Correlation,C562793,C097949,DiseaseOrPhenotypicFeature,ChemicalEntity,HHRH,"1,25-dihydroxyvitamin D",0,True,1,168,284,116,No
+16849419,Association,C562793,c|SUB|G||A,DiseaseOrPhenotypicFeature,SequenceVariant,HHRH,G-to-A,0,True,1,1031,1105,74,Novel
+16849419,Positive_Correlation,C562793,c|DEL||85,DiseaseOrPhenotypicFeature,SequenceVariant,HHRH,85-bp deletion,0,True,1,1031,1071,40,Novel
+16849419,Positive_Correlation,C562793,c|DEL||101,DiseaseOrPhenotypicFeature,SequenceVariant,HHRH,101-bp deletion,1,True,1,761,860,99,Novel
+16849419,Association,142680,C562793,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,SLC34A3,hereditary hypophosphatemic rickets with hypercalciuria,0,True,0,26,45,19,Novel
+19789368,Negative_Correlation,D014807,D015179,ChemicalEntity,DiseaseOrPhenotypicFeature,Vitamin D,colon cancer,0,True,1,97,172,75,No
+19789368,Negative_Correlation,D014807,D009369,ChemicalEntity,DiseaseOrPhenotypicFeature,Vitamin D,cancers,0,True,1,97,153,56,No
+19789368,Positive_Correlation,D009369,7421,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,tumors,VDR,0,True,1,665,679,14,Novel
+19789368,Association,3845,D015179,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,KRAS,colorectal cancer,0,True,0,60,78,18,Novel
+19789368,Association,3845,1432,GeneOrGeneProduct,GeneOrGeneProduct,RAS,mitogen-activated protein kinase,0,True,1,360,364,4,No
+19789368,Association,5290,D015179,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,PIK3CA,colorectal cancer,0,True,0,49,78,29,Novel
+19789368,Association,5290,207,GeneOrGeneProduct,GeneOrGeneProduct,PI3K,AKT,0,True,1,1863,1868,5,No
+19789368,Positive_Correlation,7421,D015179,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,vitamin D receptor,colon cancer,1,True,1,190,172,18,Novel
+19789368,Bind,7421,D014807,GeneOrGeneProduct,ChemicalEntity,vitamin D receptor,Vitamin D,1,True,1,190,97,93,No
+19789368,Association,7421,3845,GeneOrGeneProduct,GeneOrGeneProduct,VDR,RAS,0,True,1,1845,1850,5,Novel
+19789368,Association,7421,5290,GeneOrGeneProduct,GeneOrGeneProduct,VDR,PI3K,0,True,1,1845,1863,18,Novel
+24442316,Association,14718,D008107,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,AST,hepatic inflammation,0,True,1,2207,2223,16,Novel
+24442316,Association,76282,D008107,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ALT,hepatic inflammation,0,True,1,2203,2223,20,Novel
+24442316,Positive_Correlation,C025205,14718,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",AST,0,True,1,2154,2207,53,Novel
+24442316,Positive_Correlation,C025205,76282,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",ALT,0,True,1,2154,2203,49,Novel
+24442316,Negative_Correlation,C025205,15894,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",ICAM-1,1,True,1,2154,1987,167,Novel
+24442316,Negative_Correlation,C025205,22329,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",VCAM-1,1,True,1,2154,1979,175,Novel
+24442316,Negative_Correlation,C025205,17395,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",MMP-2/9,0,True,1,2154,2297,143,Novel
+24442316,Negative_Correlation,C025205,17390,ChemicalEntity,GeneOrGeneProduct,"1,10-phenanthroline",MMP-2/9,0,True,1,2154,2297,143,Novel
+24442316,Negative_Correlation,C025205,D008107,ChemicalEntity,DiseaseOrPhenotypicFeature,"1,10-phenanthroline",hepatic inflammation,0,True,1,2154,2223,69,Novel
+24442316,Positive_Correlation,D008107,D008070,DiseaseOrPhenotypicFeature,ChemicalEntity,injured liver,LPS,0,True,1,2524,2557,33,No
+24442316,Positive_Correlation,D008107,D008315,DiseaseOrPhenotypicFeature,ChemicalEntity,liver inflammation,MDA,0,True,1,1791,1914,123,Novel
+24442316,Positive_Correlation,D008107,D017665,DiseaseOrPhenotypicFeature,ChemicalEntity,liver inflammation,.OH,0,True,1,1791,1906,115,Novel
+24442316,Association,D008107,22371,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LSEC injury,vWF,0,True,1,2038,1998,40,Novel
+24442316,Association,D008107,15894,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LSECs from injury,ICAM-1,1,True,1,2451,2424,27,Novel
+24442316,Association,D008107,22329,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LSECs from injury,VCAM-1,1,True,1,2451,2413,38,Novel
+24442316,Association,D008107,17395,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,injury in liver,MMP-2/9,0,True,1,2270,2297,27,Novel
+24442316,Association,D008107,17390,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,injury in liver,MMP-2/9,0,True,1,2270,2297,27,Novel
+24442316,Association,D008107,54486,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LSEC injury,GST,0,True,1,2038,1941,97,Novel
+24442316,Association,D008107,20655,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,LSEC injury,SOD,0,True,1,2038,1933,105,Novel
+24442316,Association,D008107,D008055,DiseaseOrPhenotypicFeature,ChemicalEntity,liver inflammation,lipid,0,True,1,1791,1850,59,Novel
+24442316,Positive_Correlation,D005688,D008107,ChemicalEntity,DiseaseOrPhenotypicFeature,D-GalN,injured liver,0,True,1,2561,2524,37,No
+28684635,Association,D005947,111,ChemicalEntity,GeneOrGeneProduct,glucose,ADCY5,0,True,1,271,307,36,No
+28684635,Positive_Correlation,rs11708067,D003920,SequenceVariant,DiseaseOrPhenotypicFeature,rs11708067,impaired insulin secretion,0,True,1,1267,1402,135,Novel
+28684635,Association,D000242,3630,ChemicalEntity,GeneOrGeneProduct,cyclic AMP,insulin,0,True,1,403,501,98,No
+28684635,Association,111,D003920,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ADCY5,impaired insulin secretion,0,True,1,1381,1402,21,Novel
+28684635,Positive_Correlation,111,D000242,GeneOrGeneProduct,ChemicalEntity,Adenylate cyclase 5,cyclic AMP,0,True,1,355,403,48,No
+28684635,Association,D003924,D005947,DiseaseOrPhenotypicFeature,ChemicalEntity,type 2 diabetes,glucose,0,True,1,243,271,28,No
+28684635,Positive_Correlation,D003924,rs11708067,DiseaseOrPhenotypicFeature,SequenceVariant,type 2 diabetes,rs11708067,0,True,1,764,785,21,Novel
+28684635,Negative_Correlation,D003924,111,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,type 2 diabetes,ADCY5,0,True,1,541,600,59,Novel
+21750150,Association,2247,D005910,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,bFGF,glioma,0,True,1,1717,1760,43,No
+21750150,Association,2247,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,bFGF,tumor,0,True,1,1717,1731,14,No
+21750150,Negative_Correlation,2247,1602,GeneOrGeneProduct,GeneOrGeneProduct,bFGF,DACH1,1,True,1,1570,1606,36,Novel
+21750150,Positive_Correlation,D004318,1602,ChemicalEntity,GeneOrGeneProduct,doxycycline,DACH1,0,True,1,611,547,64,Novel
+21750150,Association,1602,10763,GeneOrGeneProduct,GeneOrGeneProduct,DACH1,Nestin,0,True,1,855,901,46,Novel
+21750150,Association,1602,8842,GeneOrGeneProduct,GeneOrGeneProduct,DACH1,CD133,0,True,1,855,891,36,Novel
+21750150,Association,1602,D005910,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DACH1,glioma,0,True,1,547,527,20,Novel
+21750150,Association,1602,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,DACH1,tumor,0,True,0,26,42,16,Novel
+16629641,Cotreatment,3439,D012254,GeneOrGeneProduct,ChemicalEntity,pegylated interferon,ribavirin,0,True,1,283,308,25,No
+16629641,Negative_Correlation,D006526,3439,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,HCV infection,pegylated interferon,0,True,1,241,283,42,No
+16629641,Negative_Correlation,D006526,D012254,DiseaseOrPhenotypicFeature,ChemicalEntity,HCV infection,ribavirin,0,True,1,241,308,67,No
+16629641,Association,C026956,D019698,ChemicalEntity,DiseaseOrPhenotypicFeature,Viramidine,chronic hepatitis C,0,True,1,1146,1327,181,Novel
+16629641,Negative_Correlation,C026956,D000743,ChemicalEntity,DiseaseOrPhenotypicFeature,Viramidine,hemolytic anemia,0,True,1,1146,1293,147,Novel
+16629641,Association,C026956,D012254,ChemicalEntity,ChemicalEntity,Viramidine,ribavirin,0,True,1,1146,1187,41,No
+16629641,Association,2056,D000740,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,erythropoietin,anemia,0,True,1,1040,1100,60,No
+16629641,Association,2056,D012254,GeneOrGeneProduct,ChemicalEntity,erythropoietin,ribavirin,0,True,1,1040,1079,39,No
+16629641,Negative_Correlation,3039,D006461,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,Hemoglobin,hemolysis,0,True,1,493,568,75,No
+16629641,Negative_Correlation,3039,D012254,GeneOrGeneProduct,ChemicalEntity,Hemoglobin,ribavirin,0,True,1,493,550,57,No
+16629641,Association,D012254,D019698,ChemicalEntity,DiseaseOrPhenotypicFeature,ribavirin,chronic hepatitis C,0,True,1,1254,1327,73,No
+16629641,Positive_Correlation,D012254,D000740,ChemicalEntity,DiseaseOrPhenotypicFeature,ribavirin,anemia,0,True,1,866,887,21,No
+16629641,Positive_Correlation,D012254,D006461,ChemicalEntity,DiseaseOrPhenotypicFeature,ribavirin,hemolysis,0,True,1,550,568,18,No
+16629641,Positive_Correlation,D012254,D000743,ChemicalEntity,DiseaseOrPhenotypicFeature,ribavirin,hemolytic anemia,0,True,1,1254,1293,39,No
+17166870,Association,D000081029,2022,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,PAH,ENG,0,True,1,1603,1638,35,Novel
+17166870,Negative_Correlation,c|INS||6,D000081029,SequenceVariant,DiseaseOrPhenotypicFeature,6bINS,pulmonary arterial hypertension,0,True,1,642,678,36,Novel
+17166870,Association,c|INS||6,D012595,SequenceVariant,DiseaseOrPhenotypicFeature,6bINS,SSc,0,True,1,1119,1135,16,Novel
+17166870,Association,c|INS||6,D014652,SequenceVariant,DiseaseOrPhenotypicFeature,6bINS,vascular complication,0,True,1,642,656,14,Novel
+17166870,Bind,2022,7040,GeneOrGeneProduct,GeneOrGeneProduct,ENG,transforming growth factor-beta,0,True,1,266,352,86,No
+17166870,Association,2022,D012595,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,endoglin,systemic sclerosis,0,True,0,23,54,31,Novel
+17166870,Association,2022,D014652,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ENG,vascular complication,0,True,1,1638,1662,24,Novel
+17491223,Association,D004280,D007511,ChemicalEntity,DiseaseOrPhenotypicFeature,dobutamine,ischemia,1,True,1,799,876,77,No
+17491223,Positive_Correlation,D004280,D017202,ChemicalEntity,DiseaseOrPhenotypicFeature,dobutamine,myocardial ischemia,0,True,0,79,98,19,No
+18507837,Association,29964,D001943,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,C6orf49,breast cancer,0,True,1,1745,1784,39,Novel
+18507837,Association,896,D001943,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CCND3,breast cancer,0,True,1,1883,1978,95,Novel
+18507837,Association,896,5225,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,PGC,0,True,1,1507,1552,45,No
+18507837,Association,896,10817,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,FRS3,0,True,1,1507,1542,35,No
+18507837,Association,896,29964,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,C6ofr49,0,True,1,1507,1533,26,No
+18507837,Association,896,25862,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,USP49,0,True,1,1507,1526,19,No
+18507837,Association,896,55031,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,TRFP,0,True,1,1507,1520,13,No
+18507837,Association,896,705,GeneOrGeneProduct,GeneOrGeneProduct,CCND3,BYSL,0,True,1,1507,1514,7,No
+18507837,Association,896,D003643,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CCND3,death,1,True,1,1507,1249,258,Novel
+18507837,Association,rs2479717,D001943,SequenceVariant,DiseaseOrPhenotypicFeature,rs2479717,breast cancer,0,True,1,1889,1978,89,Novel
+18507837,Positive_Correlation,rs2479717,D003643,SequenceVariant,DiseaseOrPhenotypicFeature,rs2479717,death,0,True,1,1199,1249,50,Novel
+26615423,Association,55165,D000077216,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CEP55,EOC,0,True,1,1152,1139,13,Novel
+26615423,Positive_Correlation,55165,D009362,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CEP55,intraperitoneal metastasis,0,True,1,1152,1268,116,Novel
+26615423,Positive_Correlation,55165,D008207,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CEP55,lymph node metastasis,0,True,1,1152,1233,81,Novel
+26615423,Positive_Correlation,55165,4582,GeneOrGeneProduct,GeneOrGeneProduct,CEP55,CA153,1,True,1,1511,1453,58,Novel
+26615423,Positive_Correlation,55165,D009369,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CEP55,cancers,1,True,1,263,226,37,No
+26615423,Positive_Correlation,55165,D010051,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,CEP55,ovarian cancer,0,True,1,2089,2098,9,Novel
+27384305,Association,D005947,15483,ChemicalEntity,GeneOrGeneProduct,glucose,11b-HSD1,0,True,1,1045,1077,32,Novel
+27384305,Association,D005947,D008659,ChemicalEntity,DiseaseOrPhenotypicFeature,glucose,metabolic disease,0,True,1,1045,1134,89,No
+27384305,Association,15483,D008107,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,11b-HSD1,hepatic inflammation,0,True,1,1802,1835,33,Novel
+27384305,Positive_Correlation,15483,D065626,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,11b-HSD1,NASH,0,True,1,1889,1931,42,Novel
+27384305,Association,D005234,D005230,DiseaseOrPhenotypicFeature,ChemicalEntity,steatosis,free fatty acid,0,True,1,384,442,58,No
+27384305,Positive_Correlation,D005938,15483,ChemicalEntity,GeneOrGeneProduct,Glucocorticoids,11b-hydroxysteroid dehydrogenase type 1,0,True,1,509,561,52,No
+27384305,Association,D005938,D005230,ChemicalEntity,ChemicalEntity,Glucocorticoids,free fatty acid,1,True,1,509,442,67,No
+27384305,Positive_Correlation,D044242,D065626,ChemicalEntity,DiseaseOrPhenotypicFeature,Trans-Fats,Nonalcoholic Fatty Liver Disease,0,True,0,32,101,69,No
+27384305,Positive_Correlation,D044242,D008659,ChemicalEntity,DiseaseOrPhenotypicFeature,Trans-Fats,Metabolic Syndrome,0,True,0,32,79,47,No
+27384305,Positive_Correlation,D005632,D065626,ChemicalEntity,DiseaseOrPhenotypicFeature,Fructose,Nonalcoholic Fatty Liver Disease,0,True,0,47,101,54,No
+27384305,Positive_Correlation,D005632,D008659,ChemicalEntity,DiseaseOrPhenotypicFeature,Fructose,Metabolic Syndrome,0,True,0,47,79,32,No
+15000256,Positive_Correlation,rs782013865,D001321,SequenceVariant,DiseaseOrPhenotypicFeature,A to C substitution at nucleotide 879,autistic,2,True,1,802,530,272,Novel
+15000256,Positive_Correlation,rs782013865,D008607,SequenceVariant,DiseaseOrPhenotypicFeature,A to C substitution at nucleotide 879,mentally retarded,2,True,1,802,542,260,Novel
+15000256,Association,rs782013865,D005600,SequenceVariant,DiseaseOrPhenotypicFeature,A to C substitution at nucleotide 879,fragile X syndrome,4,True,1,802,221,581,Novel
+15000256,Association,2332,D001321,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FMR1,autistic,0,True,0,56,69,13,Novel
+15000256,Association,2332,D008607,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FMR1,mentally retarded,0,True,0,56,82,26,Novel
+15000256,Association,2332,D005600,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,FMR1,fragile X syndrome,1,True,1,371,221,150,No
+15811908,Drug_Interaction,D000077582,D063325,ChemicalEntity,ChemicalEntity,amisulpride,tiapride,0,True,1,1177,1164,13,No
+15811908,Association,D010673,D000077582,DiseaseOrPhenotypicFeature,ChemicalEntity,Pheochromocytoma,amisulpride,0,True,0,0,29,29,Novel
+15811908,Association,D010673,D063325,DiseaseOrPhenotypicFeature,ChemicalEntity,Pheochromocytoma,tiapride,0,True,0,0,45,45,Novel
+15811908,Association,D001549,D010673,ChemicalEntity,DiseaseOrPhenotypicFeature,benzamide drugs,pheochromocytoma,0,True,1,694,628,66,No
+15811908,Negative_Correlation,D014700,D014839,ChemicalEntity,DiseaseOrPhenotypicFeature,verapamil,vomiting,1,True,1,439,256,183,No
+15811908,Negative_Correlation,D014700,D006261,ChemicalEntity,DiseaseOrPhenotypicFeature,verapamil,headache,1,True,1,439,243,196,No
+15811908,Negative_Correlation,D014700,D006973,ChemicalEntity,DiseaseOrPhenotypicFeature,verapamil,hypertension,1,True,1,439,218,221,No
+15811908,Cotreatment,D009529,D014700,ChemicalEntity,ChemicalEntity,nicardipine,verapamil,0,True,1,423,439,16,No
+15811908,Negative_Correlation,D009529,D014839,ChemicalEntity,DiseaseOrPhenotypicFeature,nicardipine,vomiting,1,True,1,423,256,167,No
+15811908,Negative_Correlation,D009529,D006261,ChemicalEntity,DiseaseOrPhenotypicFeature,nicardipine,headache,1,True,1,423,243,180,No
+15811908,Negative_Correlation,D009529,D006973,ChemicalEntity,DiseaseOrPhenotypicFeature,nicardipine,hypertension,1,True,1,423,218,205,No
+15811908,Positive_Correlation,D014839,D000077582,DiseaseOrPhenotypicFeature,ChemicalEntity,vomiting,amisulpride,0,True,1,256,298,42,Novel
+15811908,Positive_Correlation,D014839,D063325,DiseaseOrPhenotypicFeature,ChemicalEntity,vomiting,tiapride,0,True,1,256,321,65,Novel
+15811908,Positive_Correlation,D006261,D000077582,DiseaseOrPhenotypicFeature,ChemicalEntity,headache,amisulpride,0,True,1,243,298,55,Novel
+15811908,Positive_Correlation,D006261,D063325,DiseaseOrPhenotypicFeature,ChemicalEntity,headache,tiapride,0,True,1,243,321,78,Novel
+15811908,Positive_Correlation,D006973,D000077582,DiseaseOrPhenotypicFeature,ChemicalEntity,hypertensive,amisulpride,0,True,1,848,872,24,Novel
+15811908,Positive_Correlation,D006973,D063325,DiseaseOrPhenotypicFeature,ChemicalEntity,hypertensive,tiapride,0,True,1,1010,993,17,Novel
+19957053,Negative_Correlation,D004809,D007022,ChemicalEntity,DiseaseOrPhenotypicFeature,ephedrine,hypotension,1,True,1,234,177,57,No
+19957053,Positive_Correlation,D007022,D015742,DiseaseOrPhenotypicFeature,ChemicalEntity,hypotension,propofol,1,True,1,312,401,89,No
+19957053,Positive_Correlation,D007022,D005283,DiseaseOrPhenotypicFeature,ChemicalEntity,hypotension,fentanyl,1,True,1,312,371,59,No
+19957053,Comparison,D010656,D004809,ChemicalEntity,ChemicalEntity,phenylephrine,ephedrine,0,True,1,216,234,18,No
+19957053,Negative_Correlation,D010656,D007022,ChemicalEntity,DiseaseOrPhenotypicFeature,phenylephrine,hypotension,0,True,1,1276,1301,25,No
+17935240,Association,g|DEL|652_653|AG,D012174,SequenceVariant,DiseaseOrPhenotypicFeature,AG-deletion at nucleotide 652 and 653,XLRP,1,True,1,1050,1409,359,Novel
+17935240,Association,6103,D012174,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,RPGR,X-linked retinitis pigmentosa,0,True,1,107,150,43,No
+17935240,Positive_Correlation,g|DEL|ORF15+652_653|AG,D012174,SequenceVariant,DiseaseOrPhenotypicFeature,g.ORF15 + 652-653delAG,X-linked retinitis pigmentosa,0,True,1,68,150,82,No
+18441470,Positive_Correlation,D013575,D008094,DiseaseOrPhenotypicFeature,ChemicalEntity,syncopal attacks,Lithium,1,True,1,419,437,18,Novel
+18441470,Positive_Correlation,D054537,D008094,DiseaseOrPhenotypicFeature,ChemicalEntity,complete atrioventricular (AV) block,lithium,1,True,1,193,163,30,Novel
+18441470,Positive_Correlation,D008094,D012804,ChemicalEntity,DiseaseOrPhenotypicFeature,lithium,Sinus node dysfunction,0,True,1,163,62,101,No
+18441470,Positive_Correlation,D008094,D018376,ChemicalEntity,DiseaseOrPhenotypicFeature,lithium,adverse cardiovascular effects,0,True,1,163,129,34,No
+15036754,Negative_Correlation,D012999,65036,ChemicalEntity,GeneOrGeneProduct,soman,butyrylcholinesterases,0,True,1,165,230,65,No
+15036754,Negative_Correlation,D012999,83817,ChemicalEntity,GeneOrGeneProduct,soman,acetylcholinesterases,0,True,1,165,196,31,No
+15036754,Negative_Correlation,D012524,65036,ChemicalEntity,GeneOrGeneProduct,sarin,butyrylcholinesterases,0,True,1,155,230,75,No
+15036754,Negative_Correlation,D012524,83817,ChemicalEntity,GeneOrGeneProduct,sarin,acetylcholinesterases,0,True,1,155,196,41,No
+15036754,Negative_Correlation,D001285,D007531,ChemicalEntity,ChemicalEntity,atropine,DFP,0,True,1,1251,1247,4,Novel
+15036754,Cotreatment,D003975,D001285,ChemicalEntity,ChemicalEntity,diazepam,atropine,0,True,1,1570,1608,38,Novel
+15036754,Negative_Correlation,D003975,D007531,ChemicalEntity,ChemicalEntity,diazepam,DFP,1,True,1,1570,1536,34,Novel
+15036754,Negative_Correlation,D007531,65036,ChemicalEntity,GeneOrGeneProduct,DFP,butyrylcholinesterases,0,True,1,149,230,81,No
+15036754,Negative_Correlation,D007531,83817,ChemicalEntity,GeneOrGeneProduct,DFP,acetylcholinesterases,0,True,1,149,196,47,No
+15036754,Negative_Correlation,24408,D016291,GeneOrGeneProduct,ChemicalEntity,NMDA-receptor,dizocilpine maleate,0,True,1,803,828,25,No
+15036754,Cotreatment,C048599,D001285,ChemicalEntity,ChemicalEntity,CPA,atropine,0,True,1,1565,1608,43,Novel
+15036754,Cotreatment,C048599,D003975,ChemicalEntity,ChemicalEntity,CPA,diazepam,0,True,1,1314,1319,5,Novel
+15036754,Negative_Correlation,C048599,D007531,ChemicalEntity,ChemicalEntity,CPA,DFP,1,True,1,1565,1536,29,Novel
+15036754,Positive_Correlation,29290,C048599,GeneOrGeneProduct,ChemicalEntity,A(1)-adenosine receptor,N(6)-cyclopentyl adenosine,0,True,1,722,754,32,No
+15036754,Cotreatment,D011220,D001285,ChemicalEntity,ChemicalEntity,2PAM,atropine,0,True,1,1583,1608,25,Novel
+15036754,Cotreatment,D011220,D003975,ChemicalEntity,ChemicalEntity,2PAM,diazepam,0,True,1,1331,1319,12,Novel
+15036754,Negative_Correlation,D011220,D007531,ChemicalEntity,ChemicalEntity,2PAM,DFP,0,True,1,1331,1364,33,Novel
+15036754,Cotreatment,D011220,C048599,ChemicalEntity,ChemicalEntity,2PAM,CPA,0,True,1,1331,1314,17,Novel
+15036754,Positive_Correlation,83817,D011220,GeneOrGeneProduct,ChemicalEntity,AChE,pralidoxime-2-chloride,0,True,1,618,635,17,No
+15036754,Association,83817,D000109,GeneOrGeneProduct,ChemicalEntity,AChEs,acetylcholine,0,True,1,337,395,58,No
+15036754,Negative_Correlation,D010755,65036,ChemicalEntity,GeneOrGeneProduct,OPs,BChEs,1,True,1,284,254,30,No
+15036754,Negative_Correlation,D010755,83817,ChemicalEntity,GeneOrGeneProduct,OPs,AChEs,0,True,1,284,337,53,No
+15036754,Association,D010755,D000109,ChemicalEntity,ChemicalEntity,OPs,acetylcholine,0,True,1,284,395,111,No
+15036754,Association,D010755,D004194,ChemicalEntity,DiseaseOrPhenotypicFeature,Organophosphate,neuropathological damages,0,True,0,0,54,54,Novel
+15036754,Positive_Correlation,D010755,D012640,ChemicalEntity,DiseaseOrPhenotypicFeature,Organophosphate,convulsions,0,True,0,0,24,24,Novel
+15673851,Association,D020760,24408,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,spinal cord ischemia,NMDA receptor,0,True,1,1625,1650,25,Novel
+15673851,Association,D000701,D020760,ChemicalEntity,DiseaseOrPhenotypicFeature,opioids,spinal cord ischemia,0,True,1,1581,1625,44,Novel
+15673851,Positive_Correlation,D000701,D020258,ChemicalEntity,DiseaseOrPhenotypicFeature,opioids,neurotoxic,0,True,1,1581,1596,15,Novel
+15673851,Association,D000701,24408,ChemicalEntity,GeneOrGeneProduct,opioids,NMDA receptor,1,True,1,1581,1539,42,Novel
+15673851,Association,D020258,24408,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,neurotoxic,NMDA receptor,0,True,1,1596,1650,54,Novel
+15673851,Association,D016291,D020336,ChemicalEntity,DiseaseOrPhenotypicFeature,MK-801,spastic paraparesis,0,True,1,962,1051,89,Novel
+15673851,Association,D016291,D009020,ChemicalEntity,ChemicalEntity,MK-801,morphine,0,True,1,962,1034,72,Novel
+15673851,Association,D018698,24408,ChemicalEntity,GeneOrGeneProduct,glutamate,NMDA receptor,0,True,1,1507,1539,32,No
+15673851,Association,D020336,24408,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,spastic paraparesis,NMDA receptor,0,True,1,1452,1539,87,Novel
+15673851,Association,D009020,24408,ChemicalEntity,GeneOrGeneProduct,morphine,N-methyl-d-aspartate (NMDA) receptors,0,True,1,350,296,54,Novel
+15673851,Positive_Correlation,D009020,D018698,ChemicalEntity,ChemicalEntity,morphine,glutamate,0,True,1,1081,1121,40,Novel
+15673851,Positive_Correlation,D009020,D020336,ChemicalEntity,DiseaseOrPhenotypicFeature,morphine,spastic paraparesis,0,True,1,1034,1051,17,No
+15987266,Association,29423,D004827,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,GAP43,epilepsy,1,True,1,266,237,29,No
+15987266,Association,D010862,29423,ChemicalEntity,GeneOrGeneProduct,Pilo,GAP43,0,True,1,1237,1255,18,Novel
+15987266,Positive_Correlation,D013226,D010862,DiseaseOrPhenotypicFeature,ChemicalEntity,status epilepticus,pilocarpine,0,True,1,465,495,30,No
+15987266,Association,D003513,29423,ChemicalEntity,GeneOrGeneProduct,CHX,GAP43,0,True,1,1233,1255,22,Novel
+15987266,Negative_Correlation,D004827,D003513,DiseaseOrPhenotypicFeature,ChemicalEntity,epileptic,cycloheximide,0,True,0,82,110,28,No
+16428827,Association,D000109,D000544,ChemicalEntity,DiseaseOrPhenotypicFeature,ACh,Alzheimer's disease,0,True,1,252,301,49,No
+16428827,Positive_Correlation,D012601,D000647,ChemicalEntity,DiseaseOrPhenotypicFeature,scopolamine,amnesia,0,True,1,840,860,20,No
+16428827,Positive_Correlation,D012601,D007859|D008569,ChemicalEntity,DiseaseOrPhenotypicFeature,scopolamine,impairments of learning and memory,0,True,1,650,670,20,No
+16428827,Positive_Correlation,D000432,1103,ChemicalEntity,GeneOrGeneProduct,Methanolic,ChAT,0,True,1,327,414,87,Novel
+16428827,Association,1103,D000544,GeneOrGeneProduct,DiseaseOrPhenotypicFeature,ChAT,AD,1,True,1,414,322,92,No
+16428827,Association,1103,D000109,GeneOrGeneProduct,ChemicalEntity,ChAT,acetylcholine,0,True,1,129,237,108,No
+16428827,Association,C004742,D000109,ChemicalEntity,ChemicalEntity,daidzein,acetylcholine,0,True,1,1271,1301,30,Novel
+16428827,Negative_Correlation,C004742,D000647,ChemicalEntity,DiseaseOrPhenotypicFeature,Daidzein,amnesia,0,True,0,0,89,89,Novel
+16428827,Negative_Correlation,C004742,D012601,ChemicalEntity,ChemicalEntity,daidzein,scopolamine,0,True,1,1078,1100,22,Novel
+16428827,Positive_Correlation,C004742,1103,ChemicalEntity,GeneOrGeneProduct,Daidzein,choline acetyltransferase,0,True,0,0,19,19,Novel
+16844102,Positive_Correlation,D008055,D008694,ChemicalEntity,ChemicalEntity,lipid,MA,0,True,1,946,1035,89,Novel
+16844102,Negative_Correlation,D005978,D008694,ChemicalEntity,ChemicalEntity,glutathione,MA,0,True,1,992,1035,43,Novel
+16844102,Negative_Correlation,D012701,D008694,ChemicalEntity,ChemicalEntity,serotonin,MA,1,True,1,684,628,56,Novel
+16844102,Association,D024502,D017382,ChemicalEntity,ChemicalEntity,alpha-TC,reactive oxygen species,0,True,1,270,296,26,Novel
+16844102,Negative_Correlation,D024502,D009422,ChemicalEntity,DiseaseOrPhenotypicFeature,alpha-TC,neuronal damage,0,True,1,1136,1179,43,Novel
+16844102,Association,D024502,D008055,ChemicalEntity,ChemicalEntity,alpha-TC,lipid,1,True,1,823,946,123,Novel
+16844102,Association,D024502,D005978,ChemicalEntity,ChemicalEntity,alpha-TC,glutathione,1,True,1,1099,992,107,Novel
+16844102,Negative_Correlation,D024502,D005334,ChemicalEntity,DiseaseOrPhenotypicFeature,alpha-TC,hyperthermia,0,True,1,823,866,43,Novel
+16844102,Positive_Correlation,D024502,D012701,ChemicalEntity,ChemicalEntity,alpha-TC,serotonin,0,True,1,792,684,108,Novel
+16844102,Negative_Correlation,D024502,D008694,ChemicalEntity,ChemicalEntity,alpha-TC,MA,0,True,1,823,855,32,Novel
+16844102,Positive_Correlation,D024502,D004298,ChemicalEntity,ChemicalEntity,alpha-TC,DA,0,True,1,792,679,113,Novel
+16844102,Positive_Correlation,D008694,D020258,ChemicalEntity,DiseaseOrPhenotypicFeature,MA,neurotoxicity,0,True,1,370,381,11,No
+16844102,Positive_Correlation,D008694,D009422,ChemicalEntity,DiseaseOrPhenotypicFeature,MA,neuronal damage,0,True,1,1168,1179,11,No
+16844102,Positive_Correlation,D008694,D005334,ChemicalEntity,DiseaseOrPhenotypicFeature,MA,hyperthermia,0,True,1,855,866,11,No
+16844102,Positive_Correlation,D004298,D020258,ChemicalEntity,DiseaseOrPhenotypicFeature,dopaminergic,neurotoxicity,0,True,1,115,128,13,No
+16844102,Negative_Correlation,D004298,D008694,ChemicalEntity,ChemicalEntity,dopaminergic,MA,0,True,1,115,103,12,Novel
+16844102,Negative_Correlation,D003676,D009422,ChemicalEntity,DiseaseOrPhenotypicFeature,DFO,neuronal damage,0,True,1,1149,1179,30,Novel
+16844102,Association,D003676,D008055,ChemicalEntity,ChemicalEntity,DFO,lipid,1,True,1,836,946,110,Novel
+16844102,Association,D003676,D005978,ChemicalEntity,ChemicalEntity,DFO,glutathione,1,True,1,1112,992,120,Novel
+16844102,Negative_Correlation,D003676,D005334,ChemicalEntity,DiseaseOrPhenotypicFeature,DFO,hyperthermia,0,True,1,836,866,30,Novel
+16844102,Positive_Correlation,D003676,D012701,ChemicalEntity,ChemicalEntity,DFO,serotonin,1,True,1,584,684,100,Novel
+16844102,Negative_Correlation,D003676,D008694,ChemicalEntity,ChemicalEntity,deferoxamine,methamphetamine,0,True,0,31,47,16,Novel
+16844102,Positive_Correlation,D003676,D004298,ChemicalEntity,ChemicalEntity,DFO,dopamine,1,True,1,584,669,85,Novel
+16844102,Association,D003676,D007501,ChemicalEntity,ChemicalEntity,DFO,iron,0,True,1,339,348,9,No
+17562951,Positive_Correlation,C044834,D007674,ChemicalEntity,DiseaseOrPhenotypicFeature,iodixanol,nephropathy,0,True,1,2098,1967,131,Novel
+17562951,Comparison,D007479,C044834,ChemicalEntity,ChemicalEntity,iopamidol,iodixanol,0,True,1,2085,2098,13,Novel
+17562951,Positive_Correlation,D007479,D007674,ChemicalEntity,DiseaseOrPhenotypicFeature,iopamidol,nephropathy,0,True,1,2085,1967,118,Novel
+17562951,Positive_Correlation,D003404,C044834,ChemicalEntity,ChemicalEntity,SCr,iodixanol,0,True,1,1632,1604,28,Novel
+17562951,Positive_Correlation,D003404,D007479,ChemicalEntity,ChemicalEntity,SCr,iopamidol,0,True,1,1712,1755,43,Novel
+17562951,Positive_Correlation,D003287,D007674,ChemicalEntity,DiseaseOrPhenotypicFeature,contrast,nephropathy,0,True,0,98,115,17,No
+17879945,Association,5468,948,GeneOrGeneProduct,GeneOrGeneProduct,PPARgamma,CD36,0,True,1,1552,1625,73,No
+17879945,Association,948,D002788,GeneOrGeneProduct,ChemicalEntity,CD36,cholesteryl ester,0,True,1,1890,1983,93,Novel
+17879945,Negative_Correlation,D004958,948,ChemicalEntity,GeneOrGeneProduct,E2,CD36,0,True,1,1860,1890,30,Novel
+17879945,Negative_Correlation,D004958,D002788,ChemicalEntity,ChemicalEntity,E2,cholesteryl esters,0,True,1,1267,1300,33,Novel
+17879945,Positive_Correlation,D019438,5468,ChemicalEntity,GeneOrGeneProduct,ritonavir,PPARgamma,0,True,1,1487,1552,65,Novel
+17879945,Positive_Correlation,D019438,948,ChemicalEntity,GeneOrGeneProduct,ritonavir,CD36,1,True,1,1487,1427,60,Novel
+17879945,Association,D019438,D004958,ChemicalEntity,ChemicalEntity,ritonavir,E2,0,True,1,1344,1267,77,Novel
+17879945,Positive_Correlation,D019438,D050197,ChemicalEntity,DiseaseOrPhenotypicFeature,ritonavir,atherosclerotic lesion,0,True,1,371,401,30,No
+17879945,Negative_Correlation,D019438,D002788,ChemicalEntity,ChemicalEntity,ritonavir,cholesteryl ester,0,True,1,542,577,35,Novel
+17879945,Negative_Correlation,D004967,D002788,ChemicalEntity,ChemicalEntity,Estrogen,cholesteryl ester,0,True,0,0,18,18,Novel
+18399341,Negative_Correlation,D004837,D007022,ChemicalEntity,DiseaseOrPhenotypicFeature,epinephrine,hypotension,0,True,1,1387,1417,30,No
+18439803,Negative_Correlation,D014635,D001224,ChemicalEntity,ChemicalEntity,VPA,aspartate,1,True,1,1463,1436,27,Novel
+18439803,Negative_Correlation,D014635,D018698,ChemicalEntity,ChemicalEntity,VPA,glutamate,1,True,1,1463,1422,41,Novel
+18439803,Negative_Correlation,D014635,D010862,ChemicalEntity,ChemicalEntity,VPA,pilocarpine,0,True,1,1214,1252,38,Novel
+18439803,Association,C108761,D005680,ChemicalEntity,ChemicalEntity,N-(2-propylpentanoyl)urea,GABA,0,True,1,318,309,9,No
+18439803,Association,C108761,D005998,ChemicalEntity,ChemicalEntity,N-(2-propylpentanoyl)urea,glycine,0,True,1,318,297,21,No
+18439803,Negative_Correlation,C108761,D001224,ChemicalEntity,ChemicalEntity,N-(2-propylpentanoyl)urea,aspartate,0,True,1,318,286,32,Novel
+18439803,Negative_Correlation,C108761,D018698,ChemicalEntity,ChemicalEntity,N-(2-propylpentanoyl)urea,glutamate,0,True,1,318,275,43,Novel
+18439803,Comparison,C108761,D014635,ChemicalEntity,ChemicalEntity,VPU,VPA,1,True,1,409,403,6,Novel
+18439803,Negative_Correlation,C108761,D012640,ChemicalEntity,DiseaseOrPhenotypicFeature,VPU,seizure,0,True,1,1206,1272,66,Novel
+18439803,Negative_Correlation,C108761,D010862,ChemicalEntity,ChemicalEntity,VPU,pilocarpine,0,True,1,1485,1514,29,Novel
+18439803,Negative_Correlation,D012640,D014635,DiseaseOrPhenotypicFeature,ChemicalEntity,seizure,VPA,0,True,1,544,588,44,Novel
+18439803,Positive_Correlation,D010862,D001224,ChemicalEntity,ChemicalEntity,pilocarpine,aspartate,0,True,1,1514,1561,47,Novel
+18439803,Positive_Correlation,D010862,D018698,ChemicalEntity,ChemicalEntity,pilocarpine,glutamate,0,True,1,1514,1547,33,Novel
+18439803,Positive_Correlation,D010862,D012640,ChemicalEntity,DiseaseOrPhenotypicFeature,pilocarpine,seizure,0,True,0,90,110,20,No
+19531695,Association,D012964,D003693,ChemicalEntity,DiseaseOrPhenotypicFeature,sodium,delirium,0,True,1,1172,1198,26,Novel
+19531695,Negative_Correlation,D017374,1565,ChemicalEntity,GeneOrGeneProduct,paroxetine,CYP2D6,0,True,1,1375,1389,14,No
+19531695,Positive_Correlation,D017374,D003693,ChemicalEntity,DiseaseOrPhenotypicFeature,paroxetine,delirium,0,True,1,248,183,65,Novel
+19531695,Association,D005424,1565,ChemicalEntity,GeneOrGeneProduct,flecainide,CYP2D6,0,True,1,1339,1353,14,No
+19531695,Association,D005424,D012964,ChemicalEntity,ChemicalEntity,Flecainide,sodium,0,True,1,1105,1172,67,Novel
+19531695,Drug_Interaction,D005424,D017374,ChemicalEntity,ChemicalEntity,flecainide,paroxetine,0,True,1,868,883,15,Novel
+19531695,Positive_Correlation,D005424,D003693,ChemicalEntity,DiseaseOrPhenotypicFeature,flecainide,delirium,0,True,1,164,183,19,Novel
+19531695,Negative_Correlation,D005424,D001281,ChemicalEntity,DiseaseOrPhenotypicFeature,Flecainide,atrial fibrillation,0,True,1,625,671,46,No
+24114426,Positive_Correlation,D018817,D020920,ChemicalEntity,DiseaseOrPhenotypicFeature,ecstasy,sleep disturbance,0,True,1,1803,1740,63,Novel
+24114426,Positive_Correlation,D018817,D010554,ChemicalEntity,DiseaseOrPhenotypicFeature,"3,4-methylenedioxymethamphetamine",impulsiveness,0,True,0,83,12,71,Novel
+24114426,Positive_Correlation,D018817,D003866,ChemicalEntity,DiseaseOrPhenotypicFeature,"3,4-methylenedioxymethamphetamine",Depression,0,True,0,83,0,83,Novel
+24114426,Positive_Correlation,D018817,D008569,ChemicalEntity,DiseaseOrPhenotypicFeature,ecstasy,impaired memory,0,True,1,1803,1656,147,Novel
+24717468,Positive_Correlation,D015742,D001919,ChemicalEntity,DiseaseOrPhenotypicFeature,propofol,bradycardia,1,True,1,1780,1859,79,Novel
+24717468,Positive_Correlation,D015742,D007022,ChemicalEntity,DiseaseOrPhenotypicFeature,propofol,hypotension,1,True,1,1780,1844,64,Novel
+24717468,Positive_Correlation,D020927,D001919,ChemicalEntity,DiseaseOrPhenotypicFeature,dexmedetomidine,bradycardia,0,True,1,1761,1678,83,Novel
+24717468,Positive_Correlation,D020927,D007022,ChemicalEntity,DiseaseOrPhenotypicFeature,dexmedetomidine,hypotension,1,True,1,1761,1844,83,Novel
+24717468,Comparison,D020927,D015742,ChemicalEntity,ChemicalEntity,dexmedetomidine,propofol,0,True,1,948,967,19,Novel
+24739405,Positive_Correlation,D003687,D002375,ChemicalEntity,DiseaseOrPhenotypicFeature,DHEA,catalepsy,0,True,1,1486,1532,46,Novel
+24739405,Negative_Correlation,D003687,D012559,ChemicalEntity,DiseaseOrPhenotypicFeature,DHEA,schizophrenia,0,True,1,148,174,26,Novel
+24739405,Comparison,D003687,D000661,ChemicalEntity,ChemicalEntity,dehydroepiandrosterone,amphetamine,0,True,0,11,37,26,Novel
+24739405,Positive_Correlation,D006220,D002375,ChemicalEntity,DiseaseOrPhenotypicFeature,haloperidol,catalepsy,0,True,1,1278,1298,20,No
+24739405,Positive_Correlation,D000661,D006948,ChemicalEntity,DiseaseOrPhenotypicFeature,Amphetamine,hyper locomotion,0,True,1,395,428,33,No
+24739405,Positive_Correlation,D000661,D012559,ChemicalEntity,DiseaseOrPhenotypicFeature,amphetamine,schizophrenia,0,True,0,37,57,20,No
+24840785,Association,D012964,D066126,ChemicalEntity,DiseaseOrPhenotypicFeature,Na(+),cardiotoxicity,0,True,1,275,316,41,No
+24840785,Positive_Correlation,D002118,D001145,ChemicalEntity,DiseaseOrPhenotypicFeature,Ca2+,arrhythmia,0,True,0,18,39,21,Novel
+24840785,Association,D001145,81649,DiseaseOrPhenotypicFeature,GeneOrGeneProduct,arrhythmia,p38 MAPK,0,True,0,39,81,42,Novel
+24840785,Positive_Correlation,D000157,D066126,ChemicalEntity,DiseaseOrPhenotypicFeature,aconitine,cardiotoxicity,0,True,1,334,316,18,Novel
+24840785,Positive_Correlation,D000157,D009202,ChemicalEntity,DiseaseOrPhenotypicFeature,aconitine,myocardial injury,0,True,1,725,738,13,Novel
+24840785,Association,D000157,81649,ChemicalEntity,GeneOrGeneProduct,aconitine,P38,1,True,1,1869,1797,72,Novel
+24840785,Positive_Correlation,D000157,D002118,ChemicalEntity,ChemicalEntity,aconitine,Ca(2+),0,True,1,404,394,10,Novel
+24840785,Positive_Correlation,D000157,D001145,ChemicalEntity,DiseaseOrPhenotypicFeature,Aconitine,arrhythmia,0,True,0,0,39,39,Novel
